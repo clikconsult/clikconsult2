@@ -3,6 +3,7 @@ import { ArrowRight, CheckCircle } from 'lucide-react';
 import Reveal from '../components/Reveal';
 import SEO from './SEO';
 import Illustration from './Illustrations';
+import { buildBreadcrumbSchema, buildFaqSchema } from '../data/structuredData';
 
 export default function ServicePage({ hero, overview, features, process, faqs, related, seo, illustration = 'webdev' }) {
   return (
@@ -11,6 +12,13 @@ export default function ServicePage({ hero, overview, features, process, faqs, r
         title={seo?.title || hero.label}
         description={seo?.description || hero.subheading}
         path={seo?.path || '/'}
+        schema={[
+          buildBreadcrumbSchema([
+            { name: 'Home', path: '/' },
+            { name: hero.label, path: seo?.path || '/' },
+          ]),
+          ...(faqs ? [buildFaqSchema(faqs)] : []),
+        ]}
       />
       {/* Hero */}
       <section className="max-w-6xl mx-auto px-6 pb-24 grid lg:grid-cols-2 gap-12 items-center">

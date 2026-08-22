@@ -4,6 +4,7 @@ import Reveal from '../components/Reveal';
 import SEO from '../components/SEO';
 import { posts, categoryColors } from '../data/blogPosts';
 import Illustration, { categoryToIllustration } from '../components/Illustrations';
+import { buildBreadcrumbSchema } from '../data/structuredData';
 
 export default function Blog() {
   const featured = posts[0];
@@ -15,6 +16,10 @@ export default function Blog() {
         title="Blog | Web Development & Digital Marketing Tips"
         description="Practical guides on web development, SEO, digital marketing, automation, and online business growth for Nigerian entrepreneurs."
         path="/blog"
+        schema={buildBreadcrumbSchema([
+          { name: 'Home', path: '/' },
+          { name: 'Blog', path: '/blog' },
+        ])}
       />
       {/* Hero */}
       <section className="max-w-5xl mx-auto px-6 pb-16 text-center">

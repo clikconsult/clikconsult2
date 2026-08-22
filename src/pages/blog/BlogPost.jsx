@@ -5,6 +5,7 @@ import Reveal from '../../components/Reveal';
 import SEO from '../../components/SEO';
 import { posts, categoryColors } from '../../data/blogPosts';
 import Illustration, { categoryToIllustration } from '../../components/Illustrations';
+import { buildBreadcrumbSchema, buildArticleSchema } from '../../data/structuredData';
 
 function ContentBlock({ block }) {
   switch (block.type) {
@@ -93,6 +94,14 @@ export default function BlogPost() {
         description={post.excerpt}
         path={`/blog/${post.slug}`}
         type="article"
+        schema={[
+          buildBreadcrumbSchema([
+            { name: 'Home', path: '/' },
+            { name: 'Blog', path: '/blog' },
+            { name: post.title, path: `/blog/${post.slug}` },
+          ]),
+          buildArticleSchema(post),
+        ]}
       />
       {/* Back button */}
       <div className="max-w-3xl mx-auto px-6 mb-8">

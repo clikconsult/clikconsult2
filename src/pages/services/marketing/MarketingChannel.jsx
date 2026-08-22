@@ -4,6 +4,7 @@ import { motion } from 'framer-motion';
 import Reveal from '../../../components/Reveal';
 import SEO from '../../../components/SEO';
 import { marketingChannels } from '../../../data/marketingChannels';
+import { buildBreadcrumbSchema } from '../../../data/structuredData';
 
 export default function MarketingChannel() {
   const { channel } = useParams();
@@ -40,6 +41,11 @@ export default function MarketingChannel() {
         title={`${service.title} Services in Nigeria`}
         description={`${service.desc} ${service.tagline}`}
         path={`/services/digital-marketing/${service.slug}`}
+        schema={buildBreadcrumbSchema([
+          { name: 'Home', path: '/' },
+          { name: 'Digital Marketing', path: '/services/digital-marketing' },
+          { name: service.title, path: `/services/digital-marketing/${service.slug}` },
+        ])}
       />
       {/* Back */}
       <div className="max-w-5xl mx-auto px-6 mb-8">

@@ -89,7 +89,7 @@ export default function Contact() {
                 <Phone size={18} className="text-primary" />
               </div>
               <p className="text-white font-medium text-sm mb-1">Call or WhatsApp</p>
-              <a href="tel:+2340000000000" className="text-white/40 text-sm hover:text-primary transition-colors">
+              <a href="tel:+2349038544515" className="text-white/40 text-sm hover:text-primary transition-colors">
                 +234 903 854 4515
               </a>
             </div>

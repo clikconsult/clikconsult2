@@ -4,6 +4,7 @@ import Reveal from '../../components/Reveal';
 import SEO from '../../components/SEO';
 import { marketingChannels } from '../../data/marketingChannels';
 import Illustration from '../../components/Illustrations';
+import { buildBreadcrumbSchema } from '../../data/structuredData';
 
 const results = [
   { metric: '+320%', label: 'Organic traffic growth', period: '6 months — SaaS client' },
@@ -19,6 +20,10 @@ export default function DigitalMarketing() {
         title="Digital Marketing Agency in Nigeria"
         description="Clikconsult provides SEO, PPC, social media, content marketing, email marketing, CRO, analytics, and full-funnel digital marketing services in Nigeria."
         path="/services/digital-marketing"
+        schema={buildBreadcrumbSchema([
+          { name: 'Home', path: '/' },
+          { name: 'Digital Marketing', path: '/services/digital-marketing' },
+        ])}
       />
       {/* Hero */}
       <section className="max-w-6xl mx-auto px-6 pb-24 grid lg:grid-cols-2 gap-12 items-center">

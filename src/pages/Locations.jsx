@@ -13,6 +13,7 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, CheckCircle, Mail, MapPin, Phone } from 'lucide-react';
 import Reveal from '../components/Reveal';
 import SEO from '../components/SEO';
+import { buildBreadcrumbSchema } from '../data/structuredData';
 
 const services = [
   { label: 'Web Design & Development', path: '/services/web-development' },
@@ -32,7 +33,15 @@ const stats = [
 function LocationPage({ seo, city, state, headline, subheading, intro, whyPoints, ctaText }) {
   return (
     <main className="pt-32 pb-28">
-      <SEO title={seo.title} description={seo.description} path={seo.path} />
+      <SEO
+        title={seo.title}
+        description={seo.description}
+        path={seo.path}
+        schema={buildBreadcrumbSchema([
+          { name: 'Home', path: '/' },
+          { name: city, path: seo.path },
+        ])}
+      />
 
       <section className="max-w-5xl mx-auto px-6 pb-20">
         <Reveal>

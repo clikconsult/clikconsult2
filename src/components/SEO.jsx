@@ -1,4 +1,5 @@
 import { Helmet } from 'react-helmet-async';
+import { organizationSchema, localBusinessSchema } from '../data/structuredData';
 
 const SITE_URL = 'https://clikconsult.com.ng';
 const SITE_NAME = 'Clikconsult';
@@ -13,9 +14,13 @@ export default function SEO({
   image = DEFAULT_IMAGE,
   type = 'website',
   noindex = false,
+  schema,
 }) {
   const canonicalUrl = `${SITE_URL}${path}`;
   const pageTitle = title.includes(SITE_NAME) ? title : `${title} | ${SITE_NAME}`;
+  const pageSchemas = noindex
+    ? []
+    : [organizationSchema, localBusinessSchema, ...(schema ? (Array.isArray(schema) ? schema : [schema]) : [])];
 
   return (
     <Helmet>
@@ -37,6 +42,12 @@ export default function SEO({
       <meta name="twitter:title" content={pageTitle} />
       <meta name="twitter:description" content={description} />
       <meta name="twitter:image" content={image} />
+
+      {pageSchemas.map((obj, i) => (
+        <script key={i} type="application/ld+json">
+          {JSON.stringify(obj)}
+        </script>
+      ))}
     </Helmet>
   );
 }
