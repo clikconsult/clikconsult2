@@ -4,16 +4,16 @@ export default {
   theme: {
     extend: {
       colors: {
-        primary: '#0BCEAF',
-        'primary-dark': '#09A98E',
-        dark: '#0A0F1A',
-        'dark-2': '#111827',
-        'dark-3': '#1A2235',
-        light: '#F8FAFC',
+        primary: '#C9A44C',
+        'primary-dark': '#A8862F',
+        dark: '#0D0D0F',
+        'dark-2': '#141416',
+        'dark-3': '#1C1C20',
+        light: '#FAF7F0',
         muted: '#6B7280',
       },
       fontFamily: {
-        display: ['Syne', 'sans-serif'],
+        display: ['Fraunces', 'Georgia', 'serif'],
         body: ['Inter', 'sans-serif'],
       },
       backgroundImage: {
