@@ -4,16 +4,17 @@ export default {
   theme: {
     extend: {
       colors: {
-        primary: '#C9A44C',
-        'primary-dark': '#A8862F',
-        dark: '#0D0D0F',
-        'dark-2': '#141416',
-        'dark-3': '#1C1C20',
-        light: '#FAF7F0',
+        primary: '#FF5A1F',
+        'primary-dark': '#E04A12',
+        dark: '#0E0E0E',
+        'dark-2': '#151515',
+        'dark-3': '#1E1E1E',
+        light: '#EDEDEA',
         muted: '#6B7280',
       },
       fontFamily: {
-        display: ['Fraunces', 'Georgia', 'serif'],
+        display: ['Instrument Sans', 'Inter', 'sans-serif'],
+        mono: ['JetBrains Mono', 'ui-monospace', 'monospace'],
         body: ['Inter', 'sans-serif'],
       },
       backgroundImage: {

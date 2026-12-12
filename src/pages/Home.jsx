@@ -123,7 +123,7 @@ export default function Home() {
       {/* Hero */}
       <section className="relative min-h-screen flex items-center overflow-hidden bg-dark">
         <div className="absolute inset-0 bg-mesh" />
-        <div className="absolute inset-0 bg-[linear-gradient(to_bottom,transparent_55%,#0D0D0F)]" />
+        <div className="absolute inset-0 bg-[linear-gradient(to_bottom,transparent_55%,#0E0E0E)]" />
         <div className="absolute inset-0 opacity-[0.07]"
           style={{ backgroundImage: 'radial-gradient(circle, #fff 1px, transparent 1px)', backgroundSize: '44px 44px' }} />
         <div className="absolute left-[-100px] top-1/2 -translate-y-1/2 w-[500px] h-[500px] rounded-full bg-primary/6 blur-[130px] pointer-events-none" />
