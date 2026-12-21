@@ -22,7 +22,7 @@ export default function About() {
     <main className="pt-32">
       <SEO
         title="About Clikconsult"
-        description="Learn about Clikconsult — a Nigerian digital agency founded in Lagos in 2018, helping businesses grow through web design, apps, automation, and digital marketing."
+        description="Learn about Clikconsult — a Nigerian digital agency founded in Uyo in 2018, helping businesses grow through web design, apps, automation, and digital marketing."
         path="/about"
       />
       {/* Hero */}
@@ -52,7 +52,7 @@ export default function About() {
                 className="w-32 h-32 object-contain mx-auto mb-6 opacity-90"
               />
               <p className="font-display text-5xl font-bold text-gradient opacity-40">2018</p>
-              <p className="text-white/30 text-sm mt-2">Founded in Lagos, Nigeria</p>
+              <p className="text-white/30 text-sm mt-2">Founded in Uyo, Nigeria</p>
             </div>
           </div>
         </Reveal>
@@ -62,7 +62,7 @@ export default function About() {
             Built from a belief that good technology should be accessible to every business
           </h2>
           <p className="text-white/40 leading-relaxed mb-4">
-            Clikconsult was founded in Lagos in 2018 with a single goal: give growing businesses the same quality of digital work that enterprise companies take for granted. Back then, that meant doing web projects for local SMEs who'd been burned by cheap freelancers or overpriced agencies.
+            Clikconsult was founded in Uyo in 2018 with a single goal: give growing businesses the same quality of digital work that enterprise companies take for granted. Back then, that meant doing web projects for local SMEs who'd been burned by cheap freelancers or overpriced agencies.
           </p>
           <p className="text-white/40 leading-relaxed mb-8">
             Today, we work with clients across Nigeria, the UK, the US, and Canada — delivering web platforms, mobile apps, automations, and marketing campaigns that move real business metrics.
