@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, CheckCircle, Clock, DollarSign, MessageCircle, Shield, Globe2, Star } from 'lucide-react';
+import { ArrowRight, Clock, DollarSign, MessageCircle, Shield, Globe2 } from 'lucide-react';
 import Reveal from '../components/Reveal';
 import SEO from '../components/SEO';
 
@@ -12,24 +12,26 @@ const services = [
 ];
 
 const pricing = [
-  { tier: 'Landing Page / Small Site', range: '$800 – $2,500', desc: '5–8 pages, custom design, mobile-first, basic SEO' },
-  { tier: 'Full Business Website', range: '$2,500 – $6,000', desc: 'Custom design, CMS, integrations, full SEO setup' },
-  { tier: 'E-commerce / Web App', range: '$5,000 – $15,000', desc: 'Custom functionality, payments, admin dashboards' },
-  { tier: 'Mobile App (iOS + Android)', range: '$6,000 – $20,000', desc: 'Cross-platform, backend, app store launch' },
-  { tier: 'Monthly Digital Marketing', range: '$600 – $3,000/mo', desc: 'SEO, PPC, social, content — scoped to your goals' },
+  { tier: 'Landing Page / Starter Website', range: '$750 – $1,500', desc: 'A focused landing page or compact 3–5 page website, responsive design, contact or lead form and essential on-page SEO.' },
+  { tier: 'Business Website', range: '$1,500 – $3,500', desc: 'Typically 5–12 pages, tailored design, content structure, enquiry forms, analytics setup and technical SEO foundations.' },
+  { tier: 'E-commerce Website', range: '$3,000 – $8,000', desc: 'Product catalogue, cart and checkout, payment integration, order workflows and essential store configuration.' },
+  { tier: 'Custom Web Application', range: '$5,000 – $15,000+', desc: 'User accounts, dashboards, role-based access, business workflows, APIs and integrations; complex platforms are scoped separately.' },
+  { tier: 'Mobile App (iOS + Android)', range: '$6,000 – $18,000+', desc: 'Cross-platform app with defined core features, backend/API integration and release preparation; advanced features increase scope.' },
+  { tier: 'Monthly Digital Marketing', range: '$500 – $1,500/mo', desc: 'A defined SEO, content or campaign-management scope. Advertising spend and paid third-party tools are separate.' },
 ];
 
 const reasons = [
-  { icon: DollarSign, title: 'Senior-level work, honest pricing', desc: 'You get the same calibre of engineering and design as a US agency, typically at 40-60% lower cost — without sacrificing quality or communication.' },
-  { icon: Clock, title: 'Real-time overlap with US hours', desc: 'Nigeria runs GMT+1, which overlaps with US Eastern mornings and West Coast afternoons. You get live calls and same-day responses, not 12-hour delays.' },
-  { icon: MessageCircle, title: 'Fluent English, clear communication', desc: 'No language barrier, no miscommunication over scope. Weekly updates, clear documentation, and direct access to the people doing the work.' },
-  { icon: Shield, title: 'Modern stack, no shortcuts', desc: 'React, Next.js, Node.js, Tailwind — the same technology stack used by well-funded US startups. No outdated templates or recycled themes.' },
+  { icon: DollarSign, title: 'Senior-level work, honest pricing', desc: 'Our remote delivery model allows us to offer competitive project rates. Every proposal defines the deliverables, assumptions and costs before work begins.' },
+  { icon: Clock, title: 'Real-time overlap with US hours', desc: 'We agree meeting windows, review checkpoints and response expectations at kickoff, taking the client’s time zone and project schedule into account.' },
+  { icon: MessageCircle, title: 'Fluent English, clear communication', desc: 'Project requirements, decisions and progress are documented, with agreed update channels and review points throughout delivery.' },
+  { icon: Shield, title: 'Modern stack, no shortcuts', desc: 'We select tools and architecture according to the product requirements, maintainability, integrations and expected scale—not simply because a stack is fashionable.' },
 ];
 
 export default function Global() {
   return (
     <main className="pt-32">
       <SEO
+        includeLocalBusiness={false}
         title="Web & App Development for US & Canada Businesses"
         description="Clikconsult is a Nigeria-based digital agency delivering web development, mobile apps, and digital marketing for US and Canadian businesses — senior-level work at honest pricing."
         path="/global"
@@ -45,11 +47,11 @@ export default function Global() {
               <p className="section-label">Serving clients in the US &amp; Canada</p>
             </div>
             <h1 className="section-heading mb-6 max-w-3xl">
-              World-class development.<br />
-              <span className="text-gradient">A fraction of US agency rates.</span>
+              Websites, apps and digital systems.<br />
+              <span className="text-gradient">A practical remote development partner.</span>
             </h1>
             <p className="text-white/40 text-lg max-w-2xl leading-relaxed mb-10">
-              We're a Nigeria-based digital agency building websites, apps, and marketing systems for businesses across the US and Canada — fluent communication, real-time overlap, and senior-level execution, without the New York or Toronto price tag.
+              We're a Nigeria-based digital agency working remotely with businesses in the US and Canada. We combine structured project planning, English-language communication and competitive pricing for website development, applications and digital marketing.
             </p>
             <div className="flex flex-wrap gap-4">
               <Link to="/contact" className="btn-primary px-7 py-3.5">
@@ -121,7 +123,7 @@ export default function Global() {
               Transparent USD pricing
             </h2>
             <p className="text-white/40 max-w-xl mb-14 text-lg">
-              Every project is scoped individually — these ranges give you a realistic starting point before we talk specifics.
+              These indicative USD ranges are designed as competitive starting points for defined project scopes. The final quote depends on features, content readiness, integrations, complexity and delivery requirements.
             </p>
           </Reveal>
           <div className="space-y-3">
@@ -139,7 +141,7 @@ export default function Global() {
           </div>
           <Reveal delay={0.3}>
             <p className="text-white/25 text-xs mt-6">
-              Ranges reflect typical project scope. Final pricing depends on requirements, integrations, and timeline. We'll always give you a fixed quote before work begins.
+              Indicative USD project fees, not guaranteed fixed package prices. Final pricing is confirmed in a written proposal. Domain registration, hosting, paid themes or plugins, third-party subscriptions, advertising spend, content production, taxes and other external costs are excluded unless expressly listed.
             </p>
             <Link to="/blog/us-agency-vs-nigeria-development-team-cost-comparison-2026" className="inline-flex items-center gap-1.5 text-primary/80 hover:text-primary text-sm mt-4 transition-colors">
               See a full cost comparison against US agency pricing <ArrowRight size={14} />
@@ -156,10 +158,10 @@ export default function Global() {
         </Reveal>
         <div className="space-y-5">
           {[
-            { title: 'Free discovery call', desc: 'A 30-minute call (your timezone, your platform — Zoom, Meet, Teams) to understand your goals and scope the project.' },
-            { title: 'Fixed-price proposal', desc: 'A clear, written proposal in USD with timeline, deliverables, and payment milestones. No surprises, no scope creep.' },
-            { title: 'Build with weekly updates', desc: 'Sprint-based development with regular check-ins, live previews, and direct access to the team building your project.' },
-            { title: 'Launch & support', desc: 'Deployment, handover documentation, and a support window included with every project.' },
+            { title: 'Free discovery call', desc: 'A discovery discussion at an agreed time to understand your goals, users, requirements and constraints.' },
+            { title: 'Fixed-price proposal', desc: 'A written proposal in USD setting out scope, deliverables, timeline, assumptions, responsibilities, payment milestones and any third-party costs.' },
+            { title: 'Build with weekly updates', desc: 'Development with agreed progress updates, review checkpoints and access to previews where appropriate.' },
+            { title: 'Launch & support', desc: 'Deployment and handover documentation, with the applicable post-launch support period and any ongoing maintenance arrangement stated in the proposal.' },
           ].map((step, i) => (
             <Reveal key={step.title} delay={i * 0.08}>
               <div className="card-glass p-7 flex flex-col md:flex-row gap-6 items-start">
@@ -176,20 +178,29 @@ export default function Global() {
         </div>
       </section>
 
-      {/* Trust strip */}
-      <section className="bg-dark-2 border-y border-white/5 py-16">
-        <div className="max-w-5xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
-          {[
-            { stat: '150+', label: 'Projects delivered' },
-            { stat: '98%', label: 'Client satisfaction' },
-            { stat: '6+', label: 'Years in business' },
-            { stat: '24h', label: 'Response time' },
-          ].map((s, i) => (
-            <Reveal key={s.label} delay={i * 0.08}>
-              <p className="font-display text-3xl font-bold text-gradient mb-1">{s.stat}</p>
-              <p className="text-white/40 text-sm">{s.label}</p>
-            </Reveal>
-          ))}
+      {/* International project arrangements */}
+      <section className="bg-dark-2 border-y border-white/5 py-20">
+        <div className="max-w-6xl mx-auto px-6 grid gap-10 md:grid-cols-2">
+          <Reveal>
+            <p className="section-label mb-4">Working internationally</p>
+            <h2 className="section-heading mb-5">Clear terms before development starts</h2>
+            <p className="text-white/45 leading-relaxed">Before kickoff, we document the agreed scope, milestones, review responsibilities, payment schedule and communication arrangements. This gives both sides a shared reference throughout the project.</p>
+          </Reveal>
+          <div className="space-y-4">
+            {[
+              { title: 'USD proposals and milestone payments', desc: 'Quotes are prepared in USD. The payment schedule and accepted payment method are confirmed in the proposal and invoice before work begins.' },
+              { title: 'Ownership and third-party services', desc: 'The agreement identifies the deliverables, source files and intellectual-property transfer or licensing terms. Domain, hosting, software subscriptions and other third-party charges are identified separately.' },
+              { title: 'Time zones and project updates', desc: 'Meeting times, response expectations and progress updates are agreed at kickoff to accommodate the client’s location and the project schedule.' },
+              { title: 'Launch and aftercare', desc: 'The proposal states what is included at launch, the post-launch support period, and any optional maintenance or ongoing service.' },
+            ].map((item, i) => (
+              <Reveal key={item.title} delay={i * 0.05}>
+                <div className="card-glass p-5">
+                  <h3 className="font-display font-bold text-white mb-2">{item.title}</h3>
+                  <p className="text-white/40 text-sm leading-relaxed">{item.desc}</p>
+                </div>
+              </Reveal>
+            ))}
+          </div>
         </div>
       </section>
 

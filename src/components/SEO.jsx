@@ -14,13 +14,14 @@ export default function SEO({
   image = DEFAULT_IMAGE,
   type = 'website',
   noindex = false,
+  includeLocalBusiness = true,
   schema,
 }) {
   const canonicalUrl = `${SITE_URL}${path}`;
   const pageTitle = title.includes(SITE_NAME) ? title : `${title} | ${SITE_NAME}`;
   const pageSchemas = noindex
     ? []
-    : [organizationSchema, localBusinessSchema, ...(schema ? (Array.isArray(schema) ? schema : [schema]) : [])];
+    : [organizationSchema, ...(includeLocalBusiness ? [localBusinessSchema] : []), ...(schema ? (Array.isArray(schema) ? schema : [schema]) : [])];
 
   return (
     <Helmet>
