@@ -10,7 +10,7 @@ const services = [
   { icon: Smartphone, label: 'Mobile App Dev', desc: 'Mobile applications for iOS and Android, designed around your users and use cases.', path: '/services/mobile-apps', color: 'from-violet-500/20 to-purple-500/20' },
   { icon: Monitor, label: 'Desktop Apps', desc: 'Desktop software for business workflows and operational requirements.', path: '/services/desktop-apps', color: 'from-emerald-500/20 to-teal-500/20' },
   { icon: Zap, label: 'Web Automations', desc: 'Connect tools and automate repeatable tasks across your business workflows.', path: '/services/web-automations', color: 'from-amber-500/20 to-orange-500/20' },
-  { icon: TrendingUp, label: 'Digital Marketing', desc: 'Digital marketing services to improve your brand's online visibility and reach relevant audiences.', path: '/services/digital-marketing', color: 'from-rose-500/20 to-pink-500/20' },
+  { icon: TrendingUp, label: 'Digital Marketing', desc: 'Digital marketing services to improve your brand\'s online visibility and reach relevant audiences.', path: '/services/digital-marketing', color: 'from-rose-500/20 to-pink-500/20' },
 ];
 
 const process = [
