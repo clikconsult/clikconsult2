@@ -6,11 +6,11 @@ import SEO from '../components/SEO';
 import { posts, categoryColors } from '../data/blogPosts';
 
 const services = [
-  { icon: Globe, label: 'Web Development', desc: 'High-performance websites and web apps built to convert visitors into clients.', path: '/services/web-development', color: 'from-cyan-500/20 to-blue-500/20' },
-  { icon: Smartphone, label: 'Mobile App Dev', desc: 'iOS and Android apps that users actually enjoy using.', path: '/services/mobile-apps', color: 'from-violet-500/20 to-purple-500/20' },
-  { icon: Monitor, label: 'Desktop Apps', desc: 'Powerful offline-capable software for Windows, Mac, and Linux.', path: '/services/desktop-apps', color: 'from-emerald-500/20 to-teal-500/20' },
-  { icon: Zap, label: 'Web Automations', desc: 'Eliminate repetitive tasks. Save hours every week with smart automation.', path: '/services/web-automations', color: 'from-amber-500/20 to-orange-500/20' },
-  { icon: TrendingUp, label: 'Digital Marketing', desc: 'Data-driven campaigns that put your brand in front of the right audience.', path: '/services/digital-marketing', color: 'from-rose-500/20 to-pink-500/20' },
+  { icon: Globe, label: 'Web Development', desc: 'Business websites and web applications planned around your organisation's needs.', path: '/services/web-development', color: 'from-cyan-500/20 to-blue-500/20' },
+  { icon: Smartphone, label: 'Mobile App Dev', desc: 'Mobile applications for iOS and Android, designed around your users and use cases.', path: '/services/mobile-apps', color: 'from-violet-500/20 to-purple-500/20' },
+  { icon: Monitor, label: 'Desktop Apps', desc: 'Desktop software for business workflows and operational requirements.', path: '/services/desktop-apps', color: 'from-emerald-500/20 to-teal-500/20' },
+  { icon: Zap, label: 'Web Automations', desc: 'Connect tools and automate repeatable tasks across your business workflows.', path: '/services/web-automations', color: 'from-amber-500/20 to-orange-500/20' },
+  { icon: TrendingUp, label: 'Digital Marketing', desc: 'Digital marketing services to improve your brand's online visibility and reach relevant audiences.', path: '/services/digital-marketing', color: 'from-rose-500/20 to-pink-500/20' },
 ];
 
 const process = [
@@ -26,7 +26,7 @@ export default function Home() {
     <main>
       <SEO
         title="Clikconsult | Nigerian Web Design, Digital Marketing & IT Consulting Agency"
-        description="Clikconsult helps Nigerian businesses build websites, apps, automations, and digital marketing systems that turn visitors into clients."
+        description="Clikconsult is a Uyo, Nigeria-based digital services company providing website and application development, business automation, and digital marketing."
         path="/"
       />
       {/* Hero */}
@@ -72,7 +72,7 @@ export default function Home() {
               transition={{ duration: 0.55, delay: 0.22 }}
               className="text-white/45 text-lg leading-relaxed mb-11 max-w-lg"
             >
-              We build websites, apps, and automations — then market them — so you stop losing business to competitors with a better digital setup.
+              We help businesses plan and build websites, applications and automations, and improve their online visibility through digital marketing.
             </motion.p>
 
             <motion.div
@@ -91,13 +91,6 @@ export default function Home() {
                 </span>
               </Link>
 
-              <Link
-                to="/portfolio"
-                className="group inline-flex items-center gap-2.5 text-white/45 hover:text-white text-sm font-medium transition-all duration-300"
-              >
-                <span className="w-7 h-px bg-white/20 group-hover:w-10 group-hover:bg-primary transition-all duration-300" />
-                See our work
-              </Link>
             </motion.div>
 
           </div>
@@ -204,10 +197,10 @@ export default function Home() {
         </Reveal>
         <div className="grid grid-cols-2 gap-4">
           {[
-            { icon: Users, title: 'Dedicated Team', desc: 'A considered approach to your requirements and priorities' },
-            { icon: Clock, title: 'On-Time Delivery', desc: 'Milestones and delivery expectations agreed before work begins' },
-            { icon: Award, title: 'Quality First', desc: 'Project work is reviewed against the agreed requirements' },
-            { icon: TrendingUp, title: 'Measurable Impact', desc: 'Where measurement applies, we identify relevant performance indicators with you' },
+            { icon: Users, title: 'Clear communication', desc: 'Project requirements, decisions and updates are discussed openly.' },
+            { icon: Clock, title: 'Defined milestones', desc: 'Scope, milestones and delivery expectations are agreed before work begins.' },
+            { icon: Award, title: 'Quality review', desc: 'Deliverables are checked against the agreed project requirements.' },
+            { icon: TrendingUp, title: 'Business priorities', desc: 'Solutions are selected to address the needs and goals discussed at the outset.' },
           ].map((item, i) => (
             <Reveal key={item.title} delay={i * 0.1}>
               <div className="card-glass p-6">
