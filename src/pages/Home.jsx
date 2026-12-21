@@ -38,7 +38,7 @@ export default function Home() {
         <div className="absolute left-[-100px] top-1/2 -translate-y-1/2 w-[500px] h-[500px] rounded-full bg-primary/6 blur-[130px] pointer-events-none" />
         <div className="absolute right-[-60px] top-1/4 w-[360px] h-[360px] rounded-full bg-blue-500/5 blur-[100px] pointer-events-none" />
 
-        <div className="relative z-10 w-full max-w-6xl mx-auto px-6 pt-32 pb-12 lg:pb-24 grid lg:grid-cols-2 gap-16 items-center">
+        <div className="relative z-10 w-full max-w-6xl mx-auto px-6 pt-32 pb-12 lg:pb-24 grid lg:grid-cols-[1.3fr_1fr] gap-12 items-center">
 
           {/* Left col */}
           <div>
@@ -59,7 +59,7 @@ export default function Home() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.65, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
               className="font-display font-bold text-white leading-[1.04] mb-7"
-              style={{ fontSize: 'clamp(2.6rem, 5.5vw, 4.6rem)' }}
+              style={{ fontSize: 'clamp(2.6rem, 4.3vw, 3.9rem)' }}
             >
               Build<br />
               a digital presence<br />
@@ -133,8 +133,8 @@ export default function Home() {
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
           {services.map((s, i) => (
-            <Reveal key={s.label} delay={i * 0.08}>
-              <Link to={s.path} className={`card-glass p-8 block group rounded-2xl bg-gradient-to-br ${s.color} border border-white/5 hover:border-primary/30 transition-all duration-300`}>
+            <Reveal key={s.label} delay={i * 0.08} className="h-full">
+              <Link to={s.path} className={`card-glass p-8 block h-full group rounded-2xl bg-gradient-to-br ${s.color} border border-white/5 hover:border-primary/30 transition-all duration-300`}>
                 <div className="w-12 h-12 rounded-xl bg-white/5 flex items-center justify-center mb-5 group-hover:bg-primary/10 transition-colors">
                   <s.icon size={22} className="text-primary" />
                 </div>
@@ -146,8 +146,8 @@ export default function Home() {
               </Link>
             </Reveal>
           ))}
-          <Reveal delay={0.4}>
-            <Link to="/contact" className="card-glass p-8 block group rounded-2xl bg-gradient-to-br from-primary/10 to-blue-500/10 border border-primary/20 hover:border-primary/50 transition-all duration-300">
+          <Reveal delay={0.4} className="h-full">
+            <Link to="/contact" className="card-glass p-8 block h-full group rounded-2xl bg-gradient-to-br from-primary/10 to-blue-500/10 border border-primary/20 hover:border-primary/50 transition-all duration-300">
               <h3 className="font-display font-bold text-white text-lg mb-2">Not sure where to start?</h3>
               <p className="text-white/40 text-sm leading-relaxed mb-4">Tell us what you're trying to achieve. We'll help you identify a practical next step.</p>
               <span className="text-primary text-xs font-medium flex items-center gap-1 group-hover:gap-2 transition-all">
@@ -202,8 +202,8 @@ export default function Home() {
             { icon: Award, title: 'Quality review', desc: 'Deliverables are checked against the agreed project requirements.' },
             { icon: TrendingUp, title: 'Business priorities', desc: 'Solutions are selected to address the needs and goals discussed at the outset.' },
           ].map((item, i) => (
-            <Reveal key={item.title} delay={i * 0.1}>
-              <div className="card-glass p-6">
+            <Reveal key={item.title} delay={i * 0.1} className="h-full">
+              <div className="card-glass p-6 h-full">
                 <item.icon size={20} className="text-primary mb-3" />
                 <h4 className="font-semibold text-white text-sm mb-1">{item.title}</h4>
                 <p className="text-white/40 text-xs leading-relaxed">{item.desc}</p>
