@@ -175,6 +175,7 @@ function LocationPage({ data }) {
         title={title}
         description={description}
         path={path}
+        includeLocalBusiness={city === "Uyo"}
         schema={[breadcrumbSchema, buildFaqSchema(faq)]}
       />
 
@@ -325,45 +326,129 @@ export function AbujaPage() {
   return <LocationPage data={locationContent.abuja} />;
 }
 
-// The remaining location pages retain their existing implementation and shared layout.
-const legacyServices = [
-  { label: 'Web Design & Development', path: '/services/web-development' },
-  { label: 'Mobile App Development', path: '/services/mobile-apps' },
-  { label: 'Desktop Applications', path: '/services/desktop-apps' },
-  { label: 'Web & Business Automation', path: '/services/web-automations' },
-  { label: 'Digital Marketing & SEO', path: '/services/digital-marketing' },
-];
-
-function LegacyLocationPage({ seo, city, state, headline, subheading, intro, whyPoints, ctaText }) {
-  return (
-    <main className="pt-32 pb-28">
-      <SEO title={seo.title} description={seo.description} path={seo.path} schema={buildBreadcrumbSchema([{ name: 'Home', path: '/' }, { name: city, path: seo.path }])} />
-      <section className="max-w-5xl mx-auto px-6 pb-20">
-        <Reveal>
-          <div className="mb-5 flex items-center gap-2"><MapPin size={14} className="text-primary" /><p className="section-label">{state}, Nigeria</p></div>
-          <h1 className="section-heading mb-6 max-w-3xl">{headline}</h1>
-          <p className="mb-10 max-w-2xl text-lg leading-relaxed text-white/40">{subheading}</p>
-          <div className="flex flex-wrap gap-4"><Link to="/contact" className="btn-primary px-7 py-3.5">Get a Free Consultation <ArrowRight size={15} /></Link><Link to="/portfolio" className="btn-outline px-7 py-3.5">See Our Work</Link></div>
-        </Reveal>
-      </section>
-      <section className="mx-auto grid max-w-5xl items-center gap-12 px-6 py-20 lg:grid-cols-2">
-        <Reveal><p className="section-label mb-4">Why Clikconsult in {city}</p><h2 className="mb-5 font-display text-3xl font-bold leading-tight text-white">{intro.heading}</h2><p className="mb-5 leading-relaxed text-white/45">{intro.body1}</p><p className="leading-relaxed text-white/45">{intro.body2}</p></Reveal>
-        <div className="space-y-3">{whyPoints.map((point, index) => <Reveal key={point} delay={index * 0.05}><div className="flex items-start gap-3 rounded-xl border border-white/10 bg-white/[0.03] p-4"><CheckCircle2 size={16} className="mt-0.5 shrink-0 text-primary" /><span className="text-sm text-white/60">{point}</span></div></Reveal>)}</div>
-      </section>
-      <section className="border-y border-white/5 bg-dark-2 py-20"><div className="mx-auto max-w-5xl px-6"><Reveal><p className="section-label mb-4">What we offer</p><h2 className="section-heading mb-10">Services for {city} businesses</h2></Reveal><div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">{legacyServices.map((service, index) => <Reveal key={service.path} delay={index * 0.05}><Link to={service.path} className="card-glass flex items-center justify-between p-6"><span className="text-sm font-medium text-white/70">{service.label}</span><ArrowRight size={15} className="text-primary" /></Link></Reveal>)}</div></div></section>
-      <section className="mx-auto max-w-3xl px-6 py-24 text-center"><Reveal><h2 className="section-heading mb-5">{ctaText}</h2><p className="mb-8 text-lg text-white/45">Tell us about your project and we will discuss the requirements, scope and next steps.</p><Link to="/contact" className="btn-primary px-8 py-4">Start a project <ArrowRight size={15} /></Link><p className="mt-7 text-sm text-white/35">Clikconsult is based in Uyo, Akwa Ibom State.</p></Reveal></section>
-    </main>
-  );
-}
+// Regional landing pages use the same detailed structure while addressing distinct local audiences.
+const regionalLocationContent = {
+  uyo: {
+    city: 'Uyo',
+    region: 'Akwa Ibom State',
+    title: 'Web Design & Digital Solutions Agency in Uyo',
+    description: 'Clikconsult is based in Uyo, Akwa Ibom State, providing website development, applications, business automation and digital marketing.',
+    path: '/locations/uyo',
+    eyebrow: 'Our home base',
+    headline: <>Digital solutions built close to <span className="text-gradient">home in Uyo.</span></>,
+    intro: 'Clikconsult is based in Uyo and works with local businesses, professionals and organisations to plan and deliver useful digital products. Whether you need a business website, an online store, an application or better digital marketing, we begin by understanding the business problem and defining a practical scope.',
+    marketHeading: 'A practical digital partner for Uyo businesses',
+    marketIntro: 'Uyo businesses need digital experiences that explain their services clearly, help customers make enquiries and support day-to-day operations. We work with organisations at different stages, from businesses establishing their first professional website to teams improving an existing digital process.',
+    marketCards: [
+      { icon: BriefcaseBusiness, title: 'Professional & service businesses', body: 'Present services, credentials and contact routes clearly so prospective customers know what you offer and how to engage.' },
+      { icon: ShoppingBag, title: 'Retail, hospitality & commerce', body: 'Organise product and service information, support enquiries and plan online ordering or e-commerce where appropriate.' },
+      { icon: Workflow, title: 'Growing teams', body: 'Identify repetitive administrative tasks and assess whether a simple integration, internal tool or automation can improve the workflow.' },
+    ],
+    approachHeading: 'Local conversations, clearly scoped delivery',
+    approachBody: 'Being based in Uyo makes local project discussions possible by arrangement. We still use a structured process: understand the users and objectives, agree the deliverables, review progress and test the agreed functionality before handover.',
+    approachPoints: [
+      'Discuss project requirements locally or remotely by arrangement.',
+      'Agree the scope, deliverables, timeline and responsibilities before work begins.',
+      'Prioritise mobile usability, clear content and appropriate search foundations.',
+      'Review the completed work against the agreed requirements before handover.',
+    ],
+    audienceHeading: 'Who we support in Uyo',
+    audienceIntro: 'We work with local businesses and organisations that need a clearer digital presence, a customer-facing platform or a practical tool for a defined business process.',
+    audience: ['Small and growing businesses', 'Professional and consulting firms', 'Retail, hospitality and service businesses', 'Organisations with operational workflows'],
+    faq: [
+      { q: 'Is Clikconsult based in Uyo?', a: 'Yes. Clikconsult is based in Uyo, Akwa Ibom State, Nigeria. Project discussions can be arranged locally or handled remotely.' },
+      { q: 'Can we meet to discuss a project?', a: 'Local discussions can be arranged by appointment. Contact us first so we can confirm a suitable time and meeting arrangement.' },
+      { q: 'What services do you provide to Uyo businesses?', a: 'Our services include website design and development, mobile and desktop applications, business automation, and digital marketing and SEO.' },
+      { q: 'How much does a website cost?', a: 'Pricing depends on the scope, content, design, functionality and integrations required. We discuss the requirements and provide a project-specific quotation before work begins.' },
+      { q: 'Do you work with clients outside Uyo?', a: 'Yes. Clikconsult works with clients in other parts of Nigeria and internationally through remote project delivery.' },
+    ],
+    ctaHeading: 'Have a digital project in Uyo?',
+    ctaBody: 'Tell us what your business needs to improve. We can discuss the requirement, agree the next steps and prepare a clear project scope.',
+  },
+  akwaIbom: {
+    city: 'Akwa Ibom',
+    region: 'Akwa Ibom State',
+    title: 'Website Development & Digital Services Across Akwa Ibom',
+    description: 'Clikconsult serves businesses across Akwa Ibom State with websites, e-commerce, applications, automation and digital marketing.',
+    path: '/locations/akwa-ibom',
+    eyebrow: 'Statewide service',
+    headline: <>Digital services for businesses across <span className="text-gradient">Akwa Ibom.</span></>,
+    intro: 'Clikconsult is based in Uyo and serves businesses and organisations across Akwa Ibom State. We help clients plan websites, e-commerce experiences, applications, workflow automation and digital marketing around their customers, operations and business objectives.',
+    marketHeading: 'Digital support across the state—not a one-size-fits-all package',
+    marketIntro: 'Businesses in Uyo, Eket, Ikot Ekpene, Oron and other communities serve different markets and operate in different ways. A local service provider may need a strong enquiry-focused website, a retailer may need a product catalogue, while a growing organisation may need a custom workflow. We scope each project around its actual requirements.',
+    marketCards: [
+      { icon: BriefcaseBusiness, title: 'Professional & local services', body: 'Make service information, areas covered, credentials and enquiry options easy for customers to understand.' },
+      { icon: ShoppingBag, title: 'Retail & tourism-related businesses', body: 'Present products, locations and customer information clearly, with online ordering or booking features where required.' },
+      { icon: Building2, title: 'Organisations & growing companies', body: 'Plan corporate websites, portals and digital systems that support communication and defined operational needs.' },
+    ],
+    approachHeading: 'A Uyo-based team serving the wider state',
+    approachBody: 'Our base is in Uyo, but project delivery is not limited to the city. We coordinate most work remotely and arrange in-person discussions outside Uyo when the project and schedule make that practical.',
+    approachPoints: [
+      'Start with a remote consultation or arrange a discussion by appointment.',
+      'Define the audience, project objectives, functionality and deliverables.',
+      'Coordinate content, design reviews and development milestones online.',
+      'Arrange in-person engagement outside Uyo when agreed and practical.',
+    ],
+    audienceHeading: 'Who we work with across Akwa Ibom',
+    audienceIntro: 'We support businesses and organisations across the state that need a website, digital product or marketing support aligned with their local audience.',
+    audience: ['Businesses in Uyo, Eket and Ikot Ekpene', 'Retail, hospitality and tourism-related services', 'Professional and consulting businesses', 'SMEs and established organisations'],
+    faq: [
+      { q: 'Where is Clikconsult located?', a: 'Clikconsult is based in Uyo, Akwa Ibom State, and serves clients across the state through remote-first project delivery.' },
+      { q: 'Do you serve businesses outside Uyo?', a: 'Yes. We work with businesses across Akwa Ibom. Most project coordination is remote, and in-person discussions outside Uyo can be arranged when practical.' },
+      { q: 'Can you build an e-commerce website for my business?', a: 'Yes. We can plan an online store around your products, catalogue structure, payment requirements and order-management needs.' },
+      { q: 'Do you provide digital marketing and SEO?', a: 'Yes. Services can include technical and on-page SEO, content planning and digital campaigns, depending on your goals and agreed scope.' },
+      { q: 'How do I get a project quotation?', a: 'Share your business goals and the features you need. We will discuss the requirements and provide a scoped quotation before work begins.' },
+    ],
+    ctaHeading: 'Let’s plan your Akwa Ibom project.',
+    ctaBody: 'Whether you are in Uyo, Eket, Ikot Ekpene or another part of the state, tell us what you want to build or improve.',
+  },
+  portHarcourt: {
+    city: 'Port Harcourt',
+    region: 'Rivers State',
+    title: 'Web Development & Digital Solutions for Port Harcourt Businesses',
+    description: 'Clikconsult serves Port Harcourt and Rivers State businesses with web development, e-commerce, applications, automation and digital marketing.',
+    path: '/locations/port-harcourt',
+    eyebrow: 'Serving Rivers State remotely',
+    headline: <>Digital platforms for <span className="text-gradient">Port Harcourt businesses.</span></>,
+    intro: 'Clikconsult is a Nigeria-based digital agency headquartered in Uyo, serving Port Harcourt businesses through remote-first delivery. We plan and build business websites, e-commerce experiences, applications and automation workflows around defined customer and operational needs.',
+    marketHeading: 'Useful digital systems for a diverse commercial city',
+    marketIntro: 'Port Harcourt businesses work across professional services, industrial supply chains, energy-related contracting, retail, hospitality and other sectors. Their digital needs may include a clear corporate capability profile, service and project enquiries, product catalogues, customer portals or better internal workflows. We scope solutions to the business rather than assume one template fits every sector.',
+    marketCards: [
+      { icon: Building2, title: 'Corporate & industrial services', body: 'Present capabilities, service lines, project information and enquiry routes in a professional corporate website.' },
+      { icon: BriefcaseBusiness, title: 'Consultants & business services', body: 'Explain specialist services, establish credibility and make it straightforward for prospective clients to request information.' },
+      { icon: Workflow, title: 'Suppliers, retailers & operators', body: 'Explore product catalogues, online enquiries, customer-facing tools and automation for repetitive business processes.' },
+    ],
+    approachHeading: 'Remote collaboration with clear project controls',
+    approachBody: 'Our team is based in Uyo, so Port Harcourt projects are coordinated remotely unless an in-person engagement is agreed. We use defined deliverables, scheduled reviews and documented decisions to keep the work clear from discovery through handover.',
+    approachPoints: [
+      'Hold discovery and project reviews through agreed online channels.',
+      'Document scope, milestones, responsibilities and acceptance criteria.',
+      'Share design or development previews for review at agreed checkpoints.',
+      'Test the agreed functionality and provide handover information at launch.',
+    ],
+    audienceHeading: 'Who we support in Port Harcourt',
+    audienceIntro: 'We can work with organisations that need a stronger digital presence or a purpose-built solution for a customer or operational process.',
+    audience: ['Energy and industrial service contractors', 'Corporate and professional service firms', 'Retailers, suppliers and distributors', 'Hospitality and customer-facing businesses'],
+    faq: [
+      { q: 'Does Clikconsult have an office in Port Harcourt?', a: 'No. Clikconsult is based in Uyo, Akwa Ibom State, and serves Port Harcourt businesses remotely. Any in-person engagement would be agreed in advance.' },
+      { q: 'Can you build a corporate website for an industrial or service company?', a: 'Yes. We can develop a corporate website that organises your capabilities, services, sectors served, project information and enquiry process.' },
+      { q: 'Do you develop customer portals or custom applications?', a: 'We can scope portals and custom applications around defined users, permissions, workflows and integrations.' },
+      { q: 'Can you help improve our visibility in Port Harcourt search results?', a: 'We can assess your website and search objectives, then scope relevant technical SEO, on-page improvements and location-relevant content.' },
+      { q: 'How are projects managed remotely?', a: 'Discovery, planning, reviews, progress updates and handover are coordinated through agreed digital channels, with deliverables and milestones documented.' },
+    ],
+    ctaHeading: 'Planning a digital project in Port Harcourt?',
+    ctaBody: 'Tell us about your business, customers and requirements. We will assess the scope and explain a practical delivery approach.',
+  },
+};
 
 export function UyoPage() {
-  return <LegacyLocationPage seo={{ title: 'Web Design & Digital Marketing Agency in Uyo', description: 'Clikconsult is a web design, mobile app, and digital marketing agency based in Uyo, Nigeria. We help Uyo businesses build a powerful online presence.', path: '/locations/uyo' }} city="Uyo" state="Akwa Ibom" headline={<>The digital agency<br /><span className="text-gradient">Uyo businesses trust.</span></>} subheading="We are based in Uyo and help businesses across Akwa Ibom with web design, applications, automation and digital marketing." intro={{ heading: "Digital services for businesses in Uyo.", body1: "Businesses need clear websites and useful digital tools to explain their services, reach customers and manage work.", body2: "Clikconsult is based in Uyo and works with organisations locally as well as clients in other parts of Nigeria through remote collaboration." }} whyPoints={['Based in Uyo, Akwa Ibom State', 'Remote and in-person project discussions by arrangement', 'Website, application, automation and marketing services', 'Project scopes based on business requirements']} ctaText="Ready to improve your Uyo business online?" />;
+  return <LocationPage data={regionalLocationContent.uyo} />;
 }
 
 export function AkwaIbomPage() {
-  return <LegacyLocationPage seo={{ title: 'Web Design & Digital Marketing Agency in Akwa Ibom', description: 'Clikconsult provides web design, mobile app development, and digital marketing services for businesses across Akwa Ibom State, Nigeria.', path: '/locations/akwa-ibom' }} city="Akwa Ibom" state="Akwa Ibom" headline={<>Digital solutions for<br /><span className="text-gradient">Akwa Ibom businesses.</span></>} subheading="Clikconsult is based in Uyo and serves businesses across Akwa Ibom State with websites, applications, automation and digital marketing." intro={{ heading: 'Practical digital services across Akwa Ibom.', body1: 'Businesses across the state have different needs, from a clear service website to an online store or a custom digital workflow.', body2: 'We discuss each organisation’s requirements and define a project scope that fits its audience, operations and objectives.' }} whyPoints={['Based in Uyo and serving Akwa Ibom State', 'Remote collaboration and consultations by arrangement', 'Websites, applications, automation and digital marketing', 'Solutions scoped around each organisation’s needs']} ctaText="Let’s discuss your Akwa Ibom project." />;
+  return <LocationPage data={regionalLocationContent.akwaIbom} />;
 }
 
 export function PortHarcourtPage() {
-  return <LegacyLocationPage seo={{ title: 'Web Design & Digital Marketing Agency Serving Port Harcourt', description: 'Clikconsult delivers web design, mobile apps, and digital marketing for businesses in Port Harcourt and Rivers State, Nigeria.', path: '/locations/port-harcourt' }} city="Port Harcourt" state="Rivers" headline={<>Digital services for<br /><span className="text-gradient">Port Harcourt businesses.</span></>} subheading="Clikconsult serves Port Harcourt businesses remotely with website development, mobile apps, automation and digital marketing." intro={{ heading: 'Digital tools for Port Harcourt businesses.', body1: 'Businesses in Port Harcourt operate across professional services, energy-related services, retail, hospitality and other sectors. Each has different website and technology requirements.', body2: 'We begin with the business objective, define the required functionality and agree a practical project scope before development.' }} whyPoints={['Remote-first project delivery from Uyo', 'Website and application development', 'Business automation and digital marketing', 'Project scopes based on defined requirements']} ctaText="Tell us what your Port Harcourt business needs." />;
+  return <LocationPage data={regionalLocationContent.portHarcourt} />;
 }
