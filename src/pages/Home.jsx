@@ -30,7 +30,7 @@ export default function Home() {
         path="/"
       />
       {/* Hero */}
-      <section className="relative min-h-screen flex items-center overflow-hidden bg-dark">
+      <section className="relative min-h-[70vh] lg:min-h-screen flex items-center overflow-hidden bg-dark">
         <div className="absolute inset-0 bg-mesh" />
         <div className="absolute inset-0 bg-[linear-gradient(to_bottom,transparent_55%,#0A0F1A)]" />
         <div className="absolute inset-0 opacity-[0.07]"
@@ -38,7 +38,7 @@ export default function Home() {
         <div className="absolute left-[-100px] top-1/2 -translate-y-1/2 w-[500px] h-[500px] rounded-full bg-primary/6 blur-[130px] pointer-events-none" />
         <div className="absolute right-[-60px] top-1/4 w-[360px] h-[360px] rounded-full bg-blue-500/5 blur-[100px] pointer-events-none" />
 
-        <div className="relative z-10 w-full max-w-6xl mx-auto px-6 pt-36 pb-24 grid lg:grid-cols-2 gap-16 items-center">
+        <div className="relative z-10 w-full max-w-6xl mx-auto px-6 pt-32 pb-12 lg:pb-24 grid lg:grid-cols-2 gap-16 items-center">
 
           {/* Left col */}
           <div>
@@ -119,7 +119,7 @@ export default function Home() {
       </section>
 
       {/* Services */}
-      <section className="py-28 max-w-6xl mx-auto px-6">
+      <section className="py-16 md:py-24 max-w-6xl mx-auto px-6">
         <Reveal>
           <p className="section-label mb-4">What we do</p>
           <h2 className="section-heading mb-4 max-w-2xl">
@@ -159,7 +159,7 @@ export default function Home() {
       </section>
 
       {/* Process */}
-      <section className="py-28 max-w-6xl mx-auto px-6">
+      <section className="py-16 md:py-24 max-w-6xl mx-auto px-6">
         <Reveal>
           <p className="section-label mb-4">How we work</p>
           <h2 className="section-heading mb-16">Our process, <span className="text-gradient">step by step</span></h2>
@@ -183,7 +183,7 @@ export default function Home() {
       </section>
 
       {/* Why Us */}
-      <section className="pt-24 pb-16 max-w-6xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
+      <section className="pt-12 pb-12 md:pt-20 md:pb-16 max-w-6xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
         <Reveal>
           <p className="section-label mb-4">Why Clikconsult</p>
           <h2 className="section-heading mb-6">
@@ -214,7 +214,7 @@ export default function Home() {
       </section>
 
       {/* Blog */}
-      <section className="pt-16 pb-24 max-w-6xl mx-auto px-6">
+      <section className="pt-12 pb-16 md:pt-16 md:pb-24 max-w-6xl mx-auto px-6">
         <Reveal>
           <p className="section-label mb-4">Insights</p>
           <h2 className="section-heading mb-4">
