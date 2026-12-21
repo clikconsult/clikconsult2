@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, CheckCircle, Clock, DollarSign, MessageCircle, Shield, Globe2, Star } from 'lucide-react';
+import { ArrowRight, Clock, DollarSign, MessageCircle, Shield, Globe2 } from 'lucide-react';
 import Reveal from '../components/Reveal';
 import SEO from '../components/SEO';
 
