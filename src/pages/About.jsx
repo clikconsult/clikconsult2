@@ -42,17 +42,18 @@ export default function About() {
       {/* Story */}
       <section className="max-w-6xl mx-auto px-6 pb-28 grid lg:grid-cols-2 gap-16 items-center">
         <Reveal>
-          <div className="aspect-[4/3] rounded-2xl bg-dark-3 border border-white/5 overflow-hidden relative flex items-center justify-center">
-            <div className="absolute inset-0 bg-mesh" />
-            <Illustration variant="network" className="absolute inset-0 w-full h-full opacity-60" />
-            <div className="relative z-10 text-center px-8">
-              <img
-                src="/logo-icon.png"
-                alt="Clikconsult"
-                className="w-32 h-32 object-contain mx-auto mb-6 opacity-90"
-              />
-              <p className="font-display text-5xl font-bold text-gradient opacity-40">2018</p>
-              <p className="text-white/30 text-sm mt-2">Founded in Uyo, Nigeria</p>
+          <div className="aspect-[4/3] rounded-2xl bg-dark-3 border border-white/5 overflow-hidden relative">
+            <img
+              src="/about-team.jpg"
+              alt="A team collaborating around a laptop with web, mobile, automation and marketing dashboards in the background"
+              width="1672"
+              height="941"
+              loading="lazy"
+              className="absolute inset-0 w-full h-full object-cover object-[78%_center]"
+            />
+            <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-dark/90 to-transparent p-6">
+              <p className="font-display text-3xl font-bold text-white leading-none">2018</p>
+              <p className="text-white/60 text-sm mt-1">Founded in Uyo, Nigeria</p>
             </div>
           </div>
         </Reveal>
