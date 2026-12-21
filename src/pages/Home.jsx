@@ -6,7 +6,7 @@ import SEO from '../components/SEO';
 import { posts, categoryColors } from '../data/blogPosts';
 
 const services = [
-  { icon: Globe, label: 'Web Development', desc: 'Business websites and web applications planned around your organisation's needs.', path: '/services/web-development', color: 'from-cyan-500/20 to-blue-500/20' },
+  { icon: Globe, label: 'Web Development', desc: 'Business websites and web applications planned around your organisation\'s needs.', path: '/services/web-development', color: 'from-cyan-500/20 to-blue-500/20' },
   { icon: Smartphone, label: 'Mobile App Dev', desc: 'Mobile applications for iOS and Android, designed around your users and use cases.', path: '/services/mobile-apps', color: 'from-violet-500/20 to-purple-500/20' },
   { icon: Monitor, label: 'Desktop Apps', desc: 'Desktop software for business workflows and operational requirements.', path: '/services/desktop-apps', color: 'from-emerald-500/20 to-teal-500/20' },
   { icon: Zap, label: 'Web Automations', desc: 'Connect tools and automate repeatable tasks across your business workflows.', path: '/services/web-automations', color: 'from-amber-500/20 to-orange-500/20' },
