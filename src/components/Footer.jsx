@@ -1,8 +1,10 @@
 import { useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { Mail, Phone, MapPin, Send, Rss, Globe, AtSign, Check } from 'lucide-react';
 
 export default function Footer() {
+  const { pathname } = useLocation();
+  const showFooterCta = !pathname.startsWith('/locations/') && pathname !== '/global';
   const year = new Date().getFullYear();
   const [email, setEmail] = useState('');
   const [status, setStatus] = useState('idle'); // idle | loading | success | error
@@ -32,20 +34,21 @@ export default function Footer() {
 
   return (
     <footer className="bg-dark-2 border-t border-white/5">
-      {/* CTA Band */}
-      <div className="bg-mesh border-b border-white/5">
-        <div className="max-w-6xl mx-auto px-6 py-20 text-center">
-          <p className="section-label mb-4">Ready to start?</p>
-          <h2 className="font-display text-4xl md:text-5xl font-bold text-white mb-6 leading-tight">
-            Don't just build a product.<br />
-            <span className="text-gradient">Build a digital advantage.</span>
-          </h2>
-          <p className="text-white/50 max-w-md mx-auto mb-8 text-lg">
-            Tell us what you need — we'll respond within 24 hours with a clear plan and honest pricing.
-          </p>
-          <Link to="/contact" className="btn-primary px-8 py-4 text-base">Book a Free Consultation</Link>
+      {showFooterCta && (
+        <div className="bg-mesh border-b border-white/5">
+          <div className="max-w-6xl mx-auto px-6 py-20 text-center">
+            <p className="section-label mb-4">Ready to start?</p>
+            <h2 className="font-display text-4xl md:text-5xl font-bold text-white mb-6 leading-tight">
+              Don't just build a product.<br />
+              <span className="text-gradient">Build a digital advantage.</span>
+            </h2>
+            <p className="text-white/50 max-w-md mx-auto mb-8 text-lg">
+              Tell us what you need — we'll respond within 24 hours with a clear plan and honest pricing.
+            </p>
+            <Link to="/contact" className="btn-primary px-8 py-4 text-base">Book a Free Consultation</Link>
+          </div>
         </div>
-      </div>
+      )}
 
       {/* Footer Grid */}
       <div className="max-w-6xl mx-auto px-6 py-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
