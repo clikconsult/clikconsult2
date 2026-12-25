@@ -58,7 +58,7 @@ const locationContent = {
     description: 'Clikconsult serves Lagos businesses with website development, e-commerce, mobile apps, SEO and business automation through remote-first delivery.',
     path: '/locations/lagos',
     eyebrow: 'Digital services for Lagos businesses',
-    headline: <>Build a stronger digital presence for your <span className="text-gradient">Lagos business.</span></>,
+    headline: <>Build a stronger digital presence for your <span className="text-primary-dark">Lagos business.</span></>,
     intro: 'In a busy commercial market, your website and digital channels need to make it easy for people to understand what you offer, trust your business and take the next step. Clikconsult helps businesses serving Lagos plan and build practical digital solutions—from customer-facing websites to marketing systems and workflow automation.',
     marketHeading: 'Digital tools for a market where customers have choices',
     marketIntro: 'Lagos businesses operate across a wide range of sectors and customer journeys. A retailer may need a clear online catalogue and checkout. A professional firm may need a credible service website and a reliable enquiry process. A growing company may need systems that reduce manual follow-up. The right solution depends on how your business attracts, serves and retains customers.',
@@ -100,7 +100,7 @@ const locationContent = {
     description: 'Clikconsult serves Abuja organisations with corporate websites, custom web applications, mobile apps, workflow automation and SEO.',
     path: '/locations/abuja',
     eyebrow: 'Digital solutions for Abuja organisations',
-    headline: <>Digital platforms that reflect your <span className="text-gradient">Abuja organisation.</span></>,
+    headline: <>Digital platforms that reflect your <span className="text-primary-dark">Abuja organisation.</span></>,
     intro: 'A professional digital presence helps an organisation explain its work, communicate with stakeholders and make services easier to access. Clikconsult works with businesses and organisations serving Abuja to plan and develop corporate websites, custom applications, mobile products and practical automation workflows.',
     marketHeading: 'Clear communication and useful systems for professional organisations',
     marketIntro: 'Organisations have different digital responsibilities. A consultancy may need to explain its services and capture enquiries. An NGO may need to present programmes, publications and impact information. A contractor or service provider may need a clear capability profile. An organisation with internal processes may need a dedicated application or workflow integration.',
@@ -145,8 +145,8 @@ function ServiceCard({ service, index }) {
         <span className="mb-5 flex h-11 w-11 items-center justify-center rounded-xl bg-primary/10 text-primary">
           <Icon size={20} />
         </span>
-        <h3 className="mb-3 text-lg font-semibold text-white">{service.title}</h3>
-        <p className="mb-6 flex-1 text-sm leading-relaxed text-white/50">{service.description}</p>
+        <h3 className="mb-3 text-lg font-semibold text-ink">{service.title}</h3>
+        <p className="mb-6 flex-1 text-sm leading-relaxed text-ink/75">{service.description}</p>
         <span className="inline-flex items-center gap-2 text-sm font-semibold text-primary">
           Explore service <ArrowRight size={15} className="transition-transform group-hover:translate-x-1" />
         </span>
@@ -179,17 +179,17 @@ function LocationPage({ data }) {
         schema={[breadcrumbSchema, buildFaqSchema(faq)]}
       />
 
-      <section className="relative overflow-hidden bg-mesh pb-20">
+      <section className="relative overflow-hidden pb-20">
         <div className="mx-auto max-w-6xl px-6">
           <Reveal>
             <div className="mb-6 flex items-center gap-2">
               <MapPin size={15} className="text-primary" />
               <p className="section-label">{eyebrow} · {region}</p>
             </div>
-            <h1 className="mb-7 max-w-4xl font-display text-4xl font-bold leading-tight text-white md:text-6xl">
+            <h1 className="mb-7 max-w-4xl font-display text-4xl font-bold leading-tight text-ink md:text-6xl">
               {headline}
             </h1>
-            <p className="mb-9 max-w-3xl text-lg leading-relaxed text-white/55">{intro}</p>
+            <p className="mb-9 max-w-3xl text-lg leading-relaxed text-ink/75">{intro}</p>
             <div className="flex flex-wrap gap-4">
               <Link to="/contact" className="btn-primary px-7 py-3.5">
                 Discuss your project <ArrowRight size={15} />
@@ -199,7 +199,7 @@ function LocationPage({ data }) {
               </Link>
             </div>
           </Reveal>
-          <div className="mt-12 flex flex-wrap items-center gap-x-6 gap-y-3 border-t border-white/10 pt-6 text-sm text-white/45">
+          <div className="mt-12 flex flex-wrap items-center gap-x-6 gap-y-3 border-t border-ink/10 pt-6 text-sm text-ink/75">
             <span className="inline-flex items-center gap-2"><Globe2 size={15} className="text-primary" /> Remote-first project delivery</span>
             <span>Based in Uyo, Akwa Ibom State</span>
             <span>Serving businesses in {city}</span>
@@ -207,22 +207,22 @@ function LocationPage({ data }) {
         </div>
       </section>
 
-      <section className="border-y border-white/5 bg-dark-2 py-20">
+      <section className="border-y border-ink/5 bg-white py-20">
         <div className="mx-auto max-w-6xl px-6">
           <Reveal>
             <p className="section-label mb-4">Understanding the market</p>
-            <h2 className="mb-5 max-w-3xl font-display text-3xl font-bold leading-tight text-white md:text-4xl">{marketHeading}</h2>
-            <p className="mb-10 max-w-3xl leading-relaxed text-white/50">{marketIntro}</p>
+            <h2 className="mb-5 max-w-3xl font-display text-3xl font-bold leading-tight text-ink md:text-4xl">{marketHeading}</h2>
+            <p className="mb-10 max-w-3xl leading-relaxed text-ink/75">{marketIntro}</p>
           </Reveal>
           <div className="grid gap-4 md:grid-cols-3">
             {marketCards.map((card, index) => {
               const Icon = card.icon;
               return (
                 <Reveal key={card.title} delay={index * 0.07}>
-                  <article className="h-full rounded-2xl border border-white/10 bg-white/[0.03] p-6">
+                  <article className="h-full rounded-2xl border border-ink/10 bg-ink/[0.03] p-6">
                     <Icon size={22} className="mb-5 text-primary" />
-                    <h3 className="mb-3 text-lg font-semibold text-white">{card.title}</h3>
-                    <p className="text-sm leading-relaxed text-white/50">{card.body}</p>
+                    <h3 className="mb-3 text-lg font-semibold text-ink">{card.title}</h3>
+                    <p className="text-sm leading-relaxed text-ink/75">{card.body}</p>
                   </article>
                 </Reveal>
               );
@@ -234,27 +234,27 @@ function LocationPage({ data }) {
       <section className="mx-auto grid max-w-6xl gap-12 px-6 py-20 lg:grid-cols-2">
         <Reveal>
           <p className="section-label mb-4">Our approach</p>
-          <h2 className="mb-5 font-display text-3xl font-bold leading-tight text-white md:text-4xl">{approachHeading}</h2>
-          <p className="leading-relaxed text-white/50">{approachBody}</p>
+          <h2 className="mb-5 font-display text-3xl font-bold leading-tight text-ink md:text-4xl">{approachHeading}</h2>
+          <p className="leading-relaxed text-ink/75">{approachBody}</p>
         </Reveal>
         <div className="space-y-4">
           {approachPoints.map((point, index) => (
             <Reveal key={point} delay={index * 0.06}>
-              <div className="flex items-start gap-3 rounded-xl border border-white/10 bg-white/[0.03] p-4">
+              <div className="flex items-start gap-3 rounded-xl border border-ink/10 bg-ink/[0.03] p-4">
                 <CheckCircle2 size={18} className="mt-0.5 shrink-0 text-primary" />
-                <p className="text-sm leading-relaxed text-white/65">{point}</p>
+                <p className="text-sm leading-relaxed text-ink/90">{point}</p>
               </div>
             </Reveal>
           ))}
         </div>
       </section>
 
-      <section className="border-y border-white/5 bg-dark-2 py-20">
+      <section className="border-y border-ink/5 bg-white py-20">
         <div className="mx-auto max-w-6xl px-6">
           <Reveal>
             <p className="section-label mb-4">What we do</p>
-            <h2 className="mb-4 font-display text-3xl font-bold text-white md:text-4xl">Digital services for {city} businesses</h2>
-            <p className="mb-10 max-w-2xl leading-relaxed text-white/50">Choose the service that matches your current requirement. If your project spans several areas, we can discuss how they fit together.</p>
+            <h2 className="mb-4 font-display text-3xl font-bold text-ink md:text-4xl">Digital services for {city} businesses</h2>
+            <p className="mb-10 max-w-2xl leading-relaxed text-ink/75">Choose the service that matches your current requirement. If your project spans several areas, we can discuss how they fit together.</p>
           </Reveal>
           <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
             {sharedServices.map((service, index) => <ServiceCard key={service.path} service={service} index={index} />)}
@@ -265,36 +265,36 @@ function LocationPage({ data }) {
       <section className="mx-auto grid max-w-6xl gap-12 px-6 py-20 lg:grid-cols-2">
         <Reveal>
           <p className="section-label mb-4">Who we support</p>
-          <h2 className="mb-5 font-display text-3xl font-bold text-white md:text-4xl">{audienceHeading}</h2>
-          <p className="leading-relaxed text-white/50">{audienceIntro}</p>
+          <h2 className="mb-5 font-display text-3xl font-bold text-ink md:text-4xl">{audienceHeading}</h2>
+          <p className="leading-relaxed text-ink/75">{audienceIntro}</p>
         </Reveal>
         <div className="grid gap-3 sm:grid-cols-2">
           {audience.map((item, index) => (
             <Reveal key={item} delay={index * 0.05}>
-              <div className="flex h-full items-start gap-3 rounded-xl border border-white/10 bg-white/[0.03] p-4">
+              <div className="flex h-full items-start gap-3 rounded-xl border border-ink/10 bg-ink/[0.03] p-4">
                 <CheckCircle2 size={17} className="mt-0.5 shrink-0 text-primary" />
-                <span className="text-sm leading-relaxed text-white/65">{item}</span>
+                <span className="text-sm leading-relaxed text-ink/90">{item}</span>
               </div>
             </Reveal>
           ))}
         </div>
       </section>
 
-      <section className="border-y border-white/5 bg-dark-2 py-20">
+      <section className="border-y border-ink/5 bg-white py-20">
         <div className="mx-auto max-w-4xl px-6">
           <Reveal>
             <p className="section-label mb-4">Frequently asked questions</p>
-            <h2 className="mb-9 font-display text-3xl font-bold text-white md:text-4xl">Questions about working with Clikconsult in {city}</h2>
+            <h2 className="mb-9 font-display text-3xl font-bold text-ink md:text-4xl">Questions about working with Clikconsult in {city}</h2>
           </Reveal>
           <div className="space-y-3">
             {faq.map((item, index) => (
               <Reveal key={item.q} delay={index * 0.04}>
-                <details className="group rounded-xl border border-white/10 bg-white/[0.03] p-5">
-                  <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold text-white marker:hidden">
+                <details className="group rounded-xl border border-ink/10 bg-ink/[0.03] p-5">
+                  <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold text-ink marker:hidden">
                     {item.q}
                     <span className="text-primary transition-transform group-open:rotate-45">+</span>
                   </summary>
-                  <p className="pt-4 text-sm leading-relaxed text-white/55">{item.a}</p>
+                  <p className="pt-4 text-sm leading-relaxed text-ink/75">{item.a}</p>
                 </details>
               </Reveal>
             ))}
@@ -305,13 +305,13 @@ function LocationPage({ data }) {
       <section className="mx-auto max-w-4xl px-6 py-24 text-center">
         <Reveal>
           <p className="section-label mb-4">Start a conversation</p>
-          <h2 className="mb-5 font-display text-3xl font-bold leading-tight text-white md:text-5xl">{ctaHeading}</h2>
-          <p className="mx-auto mb-9 max-w-2xl text-lg leading-relaxed text-white/50">{ctaBody}</p>
+          <h2 className="mb-5 font-display text-3xl font-bold leading-tight text-ink md:text-5xl">{ctaHeading}</h2>
+          <p className="mx-auto mb-9 max-w-2xl text-lg leading-relaxed text-ink/75">{ctaBody}</p>
           <div className="flex flex-wrap justify-center gap-4">
             <Link to="/contact" className="btn-primary px-8 py-4">Request a consultation <ArrowRight size={15} /></Link>
             <Link to="/portfolio" className="btn-outline px-8 py-4">Explore our portfolio</Link>
           </div>
-          <p className="mt-7 text-sm text-white/35">Clikconsult is based in Uyo, Akwa Ibom State and works with clients remotely.</p>
+          <p className="mt-7 text-sm text-ink/75">Clikconsult is based in Uyo, Akwa Ibom State and works with clients remotely.</p>
         </Reveal>
       </section>
     </main>
@@ -335,7 +335,7 @@ const regionalLocationContent = {
     description: 'Clikconsult is based in Uyo, Akwa Ibom State, providing website development, applications, business automation and digital marketing.',
     path: '/locations/uyo',
     eyebrow: 'Our home base',
-    headline: <>Digital solutions built close to <span className="text-gradient">home in Uyo.</span></>,
+    headline: <>Digital solutions built close to <span className="text-primary-dark">home in Uyo.</span></>,
     intro: 'Clikconsult is based in Uyo and works with local businesses, professionals and organisations to plan and deliver useful digital products. Whether you need a business website, an online store, an application or better digital marketing, we begin by understanding the business problem and defining a practical scope.',
     marketHeading: 'A practical digital partner for Uyo businesses',
     marketIntro: 'Uyo businesses need digital experiences that explain their services clearly, help customers make enquiries and support day-to-day operations. We work with organisations at different stages, from businesses establishing their first professional website to teams improving an existing digital process.',
@@ -372,7 +372,7 @@ const regionalLocationContent = {
     description: 'Clikconsult serves businesses across Akwa Ibom State with websites, e-commerce, applications, automation and digital marketing.',
     path: '/locations/akwa-ibom',
     eyebrow: 'Statewide service',
-    headline: <>Digital services for businesses across <span className="text-gradient">Akwa Ibom.</span></>,
+    headline: <>Digital services for businesses across <span className="text-primary-dark">Akwa Ibom.</span></>,
     intro: 'Clikconsult is based in Uyo and serves businesses and organisations across Akwa Ibom State. We help clients plan websites, e-commerce experiences, applications, workflow automation and digital marketing around their customers, operations and business objectives.',
     marketHeading: 'Digital support across the state—not a one-size-fits-all package',
     marketIntro: 'Businesses in Uyo, Eket, Ikot Ekpene, Oron and other communities serve different markets and operate in different ways. A local service provider may need a strong enquiry-focused website, a retailer may need a product catalogue, while a growing organisation may need a custom workflow. We scope each project around its actual requirements.',
@@ -409,7 +409,7 @@ const regionalLocationContent = {
     description: 'Clikconsult serves Port Harcourt and Rivers State businesses with web development, e-commerce, applications, automation and digital marketing.',
     path: '/locations/port-harcourt',
     eyebrow: 'Serving Rivers State remotely',
-    headline: <>Digital platforms for <span className="text-gradient">Port Harcourt businesses.</span></>,
+    headline: <>Digital platforms for <span className="text-primary-dark">Port Harcourt businesses.</span></>,
     intro: 'Clikconsult is a Nigeria-based digital agency headquartered in Uyo, serving Port Harcourt businesses through remote-first delivery. We plan and build business websites, e-commerce experiences, applications and automation workflows around defined customer and operational needs.',
     marketHeading: 'Useful digital systems for a diverse commercial city',
     marketIntro: 'Port Harcourt businesses work across professional services, industrial supply chains, energy-related contracting, retail, hospitality and other sectors. Their digital needs may include a clear corporate capability profile, service and project enquiries, product catalogues, customer portals or better internal workflows. We scope solutions to the business rather than assume one template fits every sector.',

@@ -25,29 +25,29 @@ export default function ServicePage({ hero, overview, features, process, faqs, r
         <Reveal>
           <p className="section-label mb-4">{hero.label}</p>
           <h1 className="section-heading mb-6 max-w-3xl">{hero.heading}</h1>
-          <p className="text-white/40 text-lg max-w-2xl leading-relaxed mb-10">{hero.subheading}</p>
+          <p className="text-ink/75 text-lg max-w-2xl leading-relaxed mb-10">{hero.subheading}</p>
           <div className="flex flex-wrap gap-4">
             <Link to="/contact" className="btn-primary px-7 py-3.5">Get a Free Quote <ArrowRight size={15} /></Link>
             <Link to="/portfolio" className="btn-outline px-7 py-3.5">See Our Work</Link>
           </div>
         </Reveal>
-        <Reveal delay={0.15}><div className="aspect-square max-w-md mx-auto rounded-2xl bg-dark-3 border border-white/5 relative overflow-hidden"><div className="absolute inset-0 bg-mesh" /><Illustration variant={illustration} className="relative z-10 w-full h-full" /></div></Reveal>
+        <Reveal delay={0.15}><div className="aspect-square max-w-md mx-auto rounded-2xl bg-white border border-ink/5 relative overflow-hidden"><div className="absolute inset-0" /><Illustration variant={illustration} className="relative z-10 w-full h-full" /></div></Reveal>
       </section>
 
       {/* Overview */}
-      <section className="bg-dark-2 border-y border-white/5 py-24">
+      <section className="bg-white border-y border-ink/5 py-24">
         <div className="max-w-6xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
           <Reveal>
             <p className="section-label mb-4">What's included</p>
-            <h2 className="font-display text-3xl font-bold text-white mb-5 leading-tight">{overview.heading}</h2>
-            <p className="text-white/40 leading-relaxed">{overview.body}</p>
+            <h2 className="font-display text-3xl font-bold text-ink mb-5 leading-tight">{overview.heading}</h2>
+            <p className="text-ink/75 leading-relaxed">{overview.body}</p>
           </Reveal>
           <div className="grid grid-cols-2 gap-3">
             {overview.bullets.map((b, i) => (
               <Reveal key={b} delay={i * 0.06}>
-                <div className="flex items-start gap-3 bg-white/3 border border-white/5 rounded-xl p-4">
+                <div className="flex items-start gap-3 bg-ink/3 border border-ink/5 rounded-xl p-4">
                   <CheckCircle size={15} className="text-primary shrink-0 mt-0.5" />
-                  <span className="text-white/60 text-sm">{b}</span>
+                  <span className="text-ink/90 text-sm">{b}</span>
                 </div>
               </Reveal>
             ))}
@@ -68,8 +68,8 @@ export default function ServicePage({ hero, overview, features, process, faqs, r
                 <div className="w-11 h-11 rounded-xl bg-primary/10 flex items-center justify-center mb-5">
                   <f.icon size={20} className="text-primary" />
                 </div>
-                <h3 className="font-display font-bold text-white mb-2">{f.title}</h3>
-                <p className="text-white/40 text-sm leading-relaxed">{f.desc}</p>
+                <h3 className="font-display font-bold text-ink mb-2">{f.title}</h3>
+                <p className="text-ink/75 text-sm leading-relaxed">{f.desc}</p>
               </div>
             </Reveal>
           ))}
@@ -77,7 +77,7 @@ export default function ServicePage({ hero, overview, features, process, faqs, r
       </section>
 
       {/* Process */}
-      <section className="bg-dark-2 border-y border-white/5 py-28">
+      <section className="bg-white border-y border-ink/5 py-28">
         <div className="max-w-6xl mx-auto px-6">
           <Reveal>
             <p className="section-label mb-4">Our approach</p>
@@ -91,8 +91,8 @@ export default function ServicePage({ hero, overview, features, process, faqs, r
                     {String(i + 1).padStart(2, '0')}
                   </div>
                   <div>
-                    <h3 className="font-display font-bold text-white text-lg mb-2">{step.title}</h3>
-                    <p className="text-white/40 text-sm leading-relaxed">{step.desc}</p>
+                    <h3 className="font-display font-bold text-ink text-lg mb-2">{step.title}</h3>
+                    <p className="text-ink/75 text-sm leading-relaxed">{step.desc}</p>
                   </div>
                 </div>
               </Reveal>
@@ -112,8 +112,8 @@ export default function ServicePage({ hero, overview, features, process, faqs, r
             {faqs.map((faq, i) => (
               <Reveal key={faq.q} delay={i * 0.06}>
                 <div className="card-glass p-6">
-                  <h4 className="font-semibold text-white mb-3">{faq.q}</h4>
-                  <p className="text-white/40 text-sm leading-relaxed">{faq.a}</p>
+                  <h4 className="font-semibold text-ink mb-3">{faq.q}</h4>
+                  <p className="text-ink/75 text-sm leading-relaxed">{faq.a}</p>
                 </div>
               </Reveal>
             ))}

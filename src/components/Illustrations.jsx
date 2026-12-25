@@ -1,8 +1,8 @@
 import { useId } from 'react';
 
 const themes = {
-  webdev: ['#22D3EE', '#3B82F6'], mobile: ['#A78BFA', '#8B5CF6'], desktop: ['#0BCEAF', '#09A98E'],
-  automation: ['#FBBF24', '#F97316'], marketing: ['#34D399', '#10B981'], network: ['#0BCEAF', '#3B82F6'],
+  webdev: ['#22D3EE', '#3B82F6'], mobile: ['#A78BFA', '#8B5CF6'], desktop: ['#0A6B5C', '#09A98E'],
+  automation: ['#FBBF24', '#F97316'], marketing: ['#34D399', '#10B981'], network: ['#0A6B5C', '#3B82F6'],
   tradevault: ['#38BDF8', '#2563EB'], glowbox: ['#FB7185', '#D946EF'], finpulse: ['#A78BFA', '#6366F1'],
   northstar: ['#2DD4BF', '#0EA5E9'], invoice: ['#FBBF24', '#F97316'], leads: ['#60A5FA', '#6366F1'],
   homes: ['#4ADE80', '#10B981'], edureach: ['#FACC15', '#F97316'], apex: ['#FB7185', '#EF4444'],

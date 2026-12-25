@@ -1,6 +1,5 @@
 import { Link } from 'react-router-dom';
-import { motion } from 'framer-motion';
-import { ArrowRight, Globe, Smartphone, Monitor, Zap, TrendingUp, Users, Award, Clock, CheckCircle } from 'lucide-react';
+import { ArrowRight, Globe, Smartphone, Monitor, Zap, TrendingUp, Clock } from 'lucide-react';
 import Reveal from '../components/Reveal';
 import SEO from '../components/SEO';
 import { posts, categoryColors } from '../data/blogPosts';
@@ -30,187 +29,62 @@ export default function Home() {
         path="/"
       />
       {/* Hero */}
-      <section className="relative min-h-[70vh] lg:min-h-screen flex items-center overflow-hidden bg-dark">
-        <div className="absolute inset-0 bg-mesh" />
-        <div className="absolute inset-0 bg-[linear-gradient(to_bottom,transparent_55%,#0A0F1A)]" />
-        <div className="absolute inset-0 opacity-[0.07]"
-          style={{ backgroundImage: 'radial-gradient(circle, #fff 1px, transparent 1px)', backgroundSize: '44px 44px' }} />
-        <div className="absolute left-[-100px] top-1/2 -translate-y-1/2 w-[500px] h-[500px] rounded-full bg-primary/6 blur-[130px] pointer-events-none" />
-        <div className="absolute right-[-60px] top-1/4 w-[360px] h-[360px] rounded-full bg-blue-500/5 blur-[100px] pointer-events-none" />
-
-        <div className="relative z-10 w-full max-w-6xl mx-auto px-6 pt-32 pb-12 lg:pb-24 grid lg:grid-cols-[1.3fr_1fr] gap-12 items-center">
-
-          {/* Left col */}
-          <div>
-            <motion.div
-              initial={{ opacity: 0, y: 14 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.45 }}
-              className="flex items-center gap-3 mb-9"
-            >
-              <span className="flex items-center gap-2 bg-primary/8 border border-primary/20 text-primary text-[11px] font-bold tracking-[0.18em] uppercase px-4 py-2 rounded-full">
-                <span className="w-1.5 h-1.5 rounded-full bg-primary animate-pulse shrink-0" />
-                IT · Marketing · Automation
-              </span>
-            </motion.div>
-
-            <motion.h1
-              initial={{ opacity: 0, y: 24 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.65, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
-              className="font-display font-bold text-white leading-[1.04] mb-7"
-              style={{ fontSize: 'clamp(2.6rem, 4.3vw, 3.9rem)' }}
-            >
-              Build<br />
-              a digital presence<br />
-              <span className="text-gradient">that actually works.</span>
-            </motion.h1>
-
-            <motion.p
-              initial={{ opacity: 0, y: 16 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.55, delay: 0.22 }}
-              className="text-white/45 text-lg leading-relaxed mb-11 max-w-lg"
-            >
-              We help businesses plan and build websites, applications and automations, and improve their online visibility through digital marketing.
-            </motion.p>
-
-            <motion.div
-              initial={{ opacity: 0, y: 12 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: 0.32 }}
-              className="flex flex-col sm:flex-row items-start sm:items-center gap-4 mb-14"
-            >
-              <Link
-                to="/contact"
-                className="group inline-flex items-center gap-3 bg-primary text-dark font-bold px-7 py-4 rounded-full text-sm tracking-wide hover:bg-primary-dark transition-all duration-300 shadow-[0_0_36px_rgba(11,206,175,0.22)] hover:shadow-[0_0_52px_rgba(11,206,175,0.38)]"
-              >
-                Get a Free Consultation
-                <span className="w-6 h-6 rounded-full bg-dark/12 flex items-center justify-center group-hover:translate-x-0.5 transition-transform">
-                  <ArrowRight size={12} />
-                </span>
-              </Link>
-
-            </motion.div>
-
+      <section className="max-w-6xl mx-auto px-6 pt-36 pb-16 md:pt-44 md:pb-24 grid lg:grid-cols-[1.4fr_1fr] gap-12 lg:gap-20 items-end">
+        <div>
+          <h1 className="font-display font-semibold text-ink tracking-tight leading-[1.08] mb-6" style={{ fontSize: 'clamp(2.4rem, 5vw, 4.25rem)' }}>
+            Websites, apps and marketing, built in Uyo.
+          </h1>
+          <p className="text-muted text-xl leading-relaxed mb-8 max-w-xl">
+            We help businesses plan and build websites, applications and automations, and get found online.
+          </p>
+          <div className="flex flex-wrap gap-3">
+            <Link to="/contact" className="btn-primary">Get a free consultation</Link>
+            <Link to="/portfolio" className="btn-outline">See our work</Link>
           </div>
-
-          {/* Right col — service approach */}
-          <motion.div
-            initial={{ opacity: 0, x: 30 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.7, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
-            className="hidden lg:grid grid-cols-2 gap-4"
-          >
-            {[
-              { icon: Globe, title: 'Web experiences', desc: 'Websites and applications shaped around your business goals.' },
-              { icon: Zap, title: 'Connected workflows', desc: 'Automation that helps reduce repetitive work and manual handoffs.' },
-              { icon: TrendingUp, title: 'Digital visibility', desc: 'Marketing services to help the right audience discover your business.' },
-              { icon: CheckCircle, title: 'Thoughtful delivery', desc: 'Defined scope, clear communication and review before handover.' },
-            ].map((item) => (
-              <div key={item.title} className="card-glass rounded-2xl p-6 bg-gradient-to-br from-primary/8 to-blue-500/5">
-                <item.icon size={21} className="text-primary mb-4" />
-                <h3 className="text-white font-semibold text-sm mb-2">{item.title}</h3>
-                <p className="text-white/40 text-xs leading-relaxed">{item.desc}</p>
-              </div>
-            ))}
-          </motion.div>
         </div>
+        <address className="not-italic border-l-4 border-primary pl-6 leading-loose">
+          <strong className="block">Talk to us</strong>
+          10 Brook Street, Uyo, Akwa Ibom State<br />
+          <a className="underline" href="tel:+2349038544515">0903 854 4515</a><br />
+          <a className="underline" href="mailto:contact@clikconsult.com.ng">contact@clikconsult.com.ng</a>
+        </address>
       </section>
 
       {/* Services */}
-      <section className="py-16 md:py-24 max-w-6xl mx-auto px-6">
-        <Reveal>
-          <p className="section-label mb-4">What we do</p>
-          <h2 className="section-heading mb-4 max-w-2xl">
-            Everything your business needs<br />
-            <span className="text-gradient">to win online</span>
-          </h2>
-          <p className="text-white/40 max-w-xl mb-16 text-lg">
-            Practical digital services shaped around your goals, users and day-to-day operations.
-          </p>
-        </Reveal>
-
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
-          {services.map((s, i) => (
-            <Reveal key={s.label} delay={i * 0.08} className="h-full">
-              <Link to={s.path} className={`card-glass p-8 block h-full group rounded-2xl bg-gradient-to-br ${s.color} border border-white/5 hover:border-primary/30 transition-all duration-300`}>
-                <div className="w-12 h-12 rounded-xl bg-white/5 flex items-center justify-center mb-5 group-hover:bg-primary/10 transition-colors">
-                  <s.icon size={22} className="text-primary" />
-                </div>
-                <h3 className="font-display font-bold text-white text-lg mb-2">{s.label}</h3>
-                <p className="text-white/40 text-sm leading-relaxed mb-4">{s.desc}</p>
-                <span className="text-primary text-xs font-medium flex items-center gap-1 group-hover:gap-2 transition-all">
-                  Learn more <ArrowRight size={12} />
-                </span>
-              </Link>
-            </Reveal>
-          ))}
-          <Reveal delay={0.4} className="h-full">
-            <Link to="/contact" className="card-glass p-8 block h-full group rounded-2xl bg-gradient-to-br from-primary/10 to-blue-500/10 border border-primary/20 hover:border-primary/50 transition-all duration-300">
-              <h3 className="font-display font-bold text-white text-lg mb-2">Not sure where to start?</h3>
-              <p className="text-white/40 text-sm leading-relaxed mb-4">Tell us what you're trying to achieve. We'll help you identify a practical next step.</p>
-              <span className="text-primary text-xs font-medium flex items-center gap-1 group-hover:gap-2 transition-all">
-                Discuss your project <ArrowRight size={12} />
-              </span>
-            </Link>
-          </Reveal>
+      <section className="bg-ink text-white">
+        <div className="max-w-6xl mx-auto px-6 py-16 md:py-24">
+          <h2 className="font-display font-semibold text-3xl md:text-4xl mb-10">What we do</h2>
+          <ul className="border-t border-white/20">
+            {services.map((s) => (
+              <li key={s.path} className="border-b border-white/20">
+                <Link to={s.path} className="grid md:grid-cols-[1fr_1.5fr] gap-2 md:gap-8 py-7 group">
+                  <h3 className="font-display font-medium text-2xl group-hover:underline underline-offset-4">{s.label}</h3>
+                  <p className="text-white/80">{s.desc}</p>
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
       {/* Process */}
-      <section className="py-16 md:py-24 max-w-6xl mx-auto px-6">
-        <Reveal>
-          <p className="section-label mb-4">How we work</p>
-          <h2 className="section-heading mb-16">Our process, <span className="text-gradient">step by step</span></h2>
-        </Reveal>
-        <div className="grid md:grid-cols-5 gap-6">
+      <section className="max-w-6xl mx-auto px-6 py-16 md:py-24 grid lg:grid-cols-[1fr_1.5fr] gap-10">
+        <div>
+          <h2 className="section-heading mb-4">How a project runs</h2>
+          <p className="text-muted mb-6">Scope, milestones and delivery expectations are agreed before work begins.</p>
+          <Link to="/about" className="btn-outline">Meet the team</Link>
+        </div>
+        <ol className="space-y-6">
           {process.map((p, i) => (
-            <Reveal key={p.title} delay={i * 0.1}>
-              <div className="relative">
-                <div className="w-10 h-10 rounded-full border border-primary/40 flex items-center justify-center text-primary text-sm font-bold mb-4">
-                  {String(i + 1).padStart(2, '0')}
-                </div>
-                <h3 className="font-display font-bold text-white mb-2">{p.title}</h3>
-                <p className="text-white/40 text-sm leading-relaxed">{p.desc}</p>
-                {i < process.length - 1 && (
-                  <div className="hidden md:block absolute top-5 left-10 right-0 h-px bg-gradient-to-r from-primary/20 to-transparent" />
-                )}
+            <li key={p.title} className="grid grid-cols-[2.5rem_1fr] border-t border-ink/15 pt-5">
+              <span className="font-display font-semibold text-primary text-xl">{i + 1}</span>
+              <div>
+                <h3 className="font-display font-semibold text-lg">{p.title}</h3>
+                <p className="text-muted">{p.desc}</p>
               </div>
-            </Reveal>
+            </li>
           ))}
-        </div>
-      </section>
-
-      {/* Why Us */}
-      <section className="pt-12 pb-12 md:pt-20 md:pb-16 max-w-6xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
-        <Reveal>
-          <p className="section-label mb-4">Why Clikconsult</p>
-          <h2 className="section-heading mb-6">
-            Technology built around<br />
-            <span className="text-gradient">the work your business needs.</span>
-          </h2>
-          <p className="text-white/40 mb-10 leading-relaxed">
-            We start by understanding the problem, agree on the scope and deliverables, and keep communication clear throughout the engagement.
-          </p>
-          <Link to="/about" className="btn-outline">Meet the team <ArrowRight size={15} /></Link>
-        </Reveal>
-        <div className="grid grid-cols-2 gap-4">
-          {[
-            { icon: Users, title: 'Clear communication', desc: 'Project requirements, decisions and updates are discussed openly.' },
-            { icon: Clock, title: 'Defined milestones', desc: 'Scope, milestones and delivery expectations are agreed before work begins.' },
-            { icon: Award, title: 'Quality review', desc: 'Deliverables are checked against the agreed project requirements.' },
-            { icon: TrendingUp, title: 'Business priorities', desc: 'Solutions are selected to address the needs and goals discussed at the outset.' },
-          ].map((item, i) => (
-            <Reveal key={item.title} delay={i * 0.1} className="h-full">
-              <div className="card-glass p-6 h-full">
-                <item.icon size={20} className="text-primary mb-3" />
-                <h4 className="font-semibold text-white text-sm mb-1">{item.title}</h4>
-                <p className="text-white/40 text-xs leading-relaxed">{item.desc}</p>
-              </div>
-            </Reveal>
-          ))}
-        </div>
+        </ol>
       </section>
 
       {/* Blog */}
@@ -219,9 +93,9 @@ export default function Home() {
           <p className="section-label mb-4">Insights</p>
           <h2 className="section-heading mb-4">
             Stay ahead with<br />
-            <span className="text-gradient">practical knowledge</span>
+            <span className="text-primary-dark">practical knowledge</span>
           </h2>
-          <p className="text-white/40 max-w-xl mb-12 text-lg">
+          <p className="text-ink/75 max-w-xl mb-12 text-lg">
             Guides, tips, and insights on building digital products that actually convert.
           </p>
         </Reveal>
@@ -230,15 +104,15 @@ export default function Home() {
           {posts.slice(0, 3).map((post, i) => (
             <Reveal key={post.slug} delay={i * 0.08}>
               <Link to={`/blog/${post.slug}`} className="block group h-full">
-                <div className={`card-glass p-7 h-full flex flex-col bg-gradient-to-br ${post.color} group-hover:border-primary/30 transition-all duration-300`}>
+                <div className={`card-glass p-7 h-full flex flex-col  group-hover:border-primary/30 transition-all duration-300`}>
                   <span className={`inline-block text-xs font-medium border rounded-full px-3 py-1 mb-4 self-start ${categoryColors[post.category] || 'text-primary border-primary/30 bg-primary/5'}`}>
                     {post.category}
                   </span>
-                  <h3 className="font-display font-bold text-white text-lg mb-3 leading-tight flex-1 group-hover:text-primary/90 transition-colors">
+                  <h3 className="font-display font-bold text-ink text-lg mb-3 leading-tight flex-1 group-hover:text-primary/90 transition-colors">
                     {post.title}
                   </h3>
-                  <p className="text-white/40 text-sm leading-relaxed mb-5">{post.excerpt}</p>
-                  <div className="flex items-center justify-between text-white/25 text-xs mt-auto">
+                  <p className="text-ink/75 text-sm leading-relaxed mb-5">{post.excerpt}</p>
+                  <div className="flex items-center justify-between text-ink/65 text-xs mt-auto">
                     <span>{post.date}</span>
                     <span className="flex items-center gap-1"><Clock size={11} /> {post.readTime}</span>
                   </div>

@@ -39,7 +39,7 @@ export default function Global() {
 
       {/* Hero */}
       <section className="relative overflow-hidden">
-        <div className="absolute inset-0 bg-mesh opacity-50" />
+        <div className="absolute inset-0 opacity-50" />
         <div className="relative max-w-5xl mx-auto px-6 pb-24">
           <Reveal>
             <div className="flex items-center gap-2 mb-6">
@@ -48,9 +48,9 @@ export default function Global() {
             </div>
             <h1 className="section-heading mb-6 max-w-3xl">
               Websites, apps and digital systems.<br />
-              <span className="text-gradient">A practical remote development partner.</span>
+              <span className="text-primary-dark">A practical remote development partner.</span>
             </h1>
-            <p className="text-white/40 text-lg max-w-2xl leading-relaxed mb-10">
+            <p className="text-ink/75 text-lg max-w-2xl leading-relaxed mb-10">
               We're a Nigeria-based digital agency working remotely with businesses in the US and Canada. We combine structured project planning, English-language communication and competitive pricing for website development, applications and digital marketing.
             </p>
             <div className="flex flex-wrap gap-4">
@@ -64,7 +64,7 @@ export default function Global() {
       </section>
 
       {/* Why us */}
-      <section className="bg-dark-2 border-y border-white/5 py-24">
+      <section className="bg-white border-y border-ink/5 py-24">
         <div className="max-w-6xl mx-auto px-6">
           <Reveal>
             <p className="section-label mb-4">Why work with us</p>
@@ -79,8 +79,8 @@ export default function Global() {
                   <div className="w-11 h-11 rounded-xl bg-primary/10 flex items-center justify-center mb-5">
                     <r.icon size={20} className="text-primary" />
                   </div>
-                  <h3 className="font-display font-bold text-white text-lg mb-2">{r.title}</h3>
-                  <p className="text-white/40 text-sm leading-relaxed">{r.desc}</p>
+                  <h3 className="font-display font-bold text-ink text-lg mb-2">{r.title}</h3>
+                  <p className="text-ink/75 text-sm leading-relaxed">{r.desc}</p>
                 </div>
               </Reveal>
             ))}
@@ -103,8 +103,8 @@ export default function Global() {
                 to={s.path}
                 className="card-glass p-7 block group h-full hover:border-primary/30 transition-all duration-300"
               >
-                <h3 className="font-display font-bold text-white text-lg mb-2">{s.label}</h3>
-                <p className="text-white/40 text-sm leading-relaxed mb-4">{s.desc}</p>
+                <h3 className="font-display font-bold text-ink text-lg mb-2">{s.label}</h3>
+                <p className="text-ink/75 text-sm leading-relaxed mb-4">{s.desc}</p>
                 <span className="text-primary text-xs font-medium flex items-center gap-1 group-hover:gap-2 transition-all">
                   Learn more <ArrowRight size={12} />
                 </span>
@@ -115,14 +115,14 @@ export default function Global() {
       </section>
 
       {/* Pricing */}
-      <section className="bg-dark-2 border-y border-white/5 py-24">
+      <section className="bg-white border-y border-ink/5 py-24">
         <div className="max-w-5xl mx-auto px-6">
           <Reveal>
             <p className="section-label mb-4">Investment</p>
             <h2 className="section-heading mb-4 max-w-2xl">
               Transparent USD pricing
             </h2>
-            <p className="text-white/40 max-w-xl mb-14 text-lg">
+            <p className="text-ink/75 max-w-xl mb-14 text-lg">
               These indicative USD ranges are designed as competitive starting points for defined project scopes. The final quote depends on features, content readiness, integrations, complexity and delivery requirements.
             </p>
           </Reveal>
@@ -131,8 +131,8 @@ export default function Global() {
               <Reveal key={p.tier} delay={i * 0.06}>
                 <div className="card-glass p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                   <div>
-                    <h3 className="font-display font-bold text-white mb-1">{p.tier}</h3>
-                    <p className="text-white/40 text-sm">{p.desc}</p>
+                    <h3 className="font-display font-bold text-ink mb-1">{p.tier}</h3>
+                    <p className="text-ink/75 text-sm">{p.desc}</p>
                   </div>
                   <p className="text-primary font-bold text-lg whitespace-nowrap">{p.range}</p>
                 </div>
@@ -140,7 +140,7 @@ export default function Global() {
             ))}
           </div>
           <Reveal delay={0.3}>
-            <p className="text-white/25 text-xs mt-6">
+            <p className="text-ink/65 text-xs mt-6">
               Indicative USD project fees, not guaranteed fixed package prices. Final pricing is confirmed in a written proposal. Domain registration, hosting, paid themes or plugins, third-party subscriptions, advertising spend, content production, taxes and other external costs are excluded unless expressly listed.
             </p>
             <Link to="/blog/us-agency-vs-nigeria-development-team-cost-comparison-2026" className="inline-flex items-center gap-1.5 text-primary/80 hover:text-primary text-sm mt-4 transition-colors">
@@ -169,8 +169,8 @@ export default function Global() {
                   {String(i + 1).padStart(2, '0')}
                 </div>
                 <div>
-                  <h3 className="font-display font-bold text-white text-lg mb-2">{step.title}</h3>
-                  <p className="text-white/40 text-sm leading-relaxed">{step.desc}</p>
+                  <h3 className="font-display font-bold text-ink text-lg mb-2">{step.title}</h3>
+                  <p className="text-ink/75 text-sm leading-relaxed">{step.desc}</p>
                 </div>
               </div>
             </Reveal>
@@ -179,12 +179,12 @@ export default function Global() {
       </section>
 
       {/* International project arrangements */}
-      <section className="bg-dark-2 border-y border-white/5 py-20">
+      <section className="bg-white border-y border-ink/5 py-20">
         <div className="max-w-6xl mx-auto px-6 grid gap-10 md:grid-cols-2">
           <Reveal>
             <p className="section-label mb-4">Working internationally</p>
             <h2 className="section-heading mb-5">Clear terms before development starts</h2>
-            <p className="text-white/45 leading-relaxed">Before kickoff, we document the agreed scope, milestones, review responsibilities, payment schedule and communication arrangements. This gives both sides a shared reference throughout the project.</p>
+            <p className="text-ink/75 leading-relaxed">Before kickoff, we document the agreed scope, milestones, review responsibilities, payment schedule and communication arrangements. This gives both sides a shared reference throughout the project.</p>
           </Reveal>
           <div className="space-y-4">
             {[
@@ -195,8 +195,8 @@ export default function Global() {
             ].map((item, i) => (
               <Reveal key={item.title} delay={i * 0.05}>
                 <div className="card-glass p-5">
-                  <h3 className="font-display font-bold text-white mb-2">{item.title}</h3>
-                  <p className="text-white/40 text-sm leading-relaxed">{item.desc}</p>
+                  <h3 className="font-display font-bold text-ink mb-2">{item.title}</h3>
+                  <p className="text-ink/75 text-sm leading-relaxed">{item.desc}</p>
                 </div>
               </Reveal>
             ))}
@@ -208,7 +208,7 @@ export default function Global() {
       <section className="py-28 max-w-3xl mx-auto px-6 text-center">
         <Reveal>
           <h2 className="section-heading mb-4">Let's talk about your project</h2>
-          <p className="text-white/40 mb-8 text-lg">
+          <p className="text-ink/75 mb-8 text-lg">
             Book a free 30-minute call. We'll discuss your goals, give you an honest assessment, and follow up with a fixed-price proposal within 48 hours.
           </p>
           <Link to="/contact" className="btn-primary px-8 py-4 text-base">

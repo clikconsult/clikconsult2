@@ -21,19 +21,19 @@ const visualSystems = {
 
 function CaseStudyVisual({ project, index }) {
   const visual = visualSystems[project.title];
-  return <div className={`relative aspect-[16/10] overflow-hidden bg-gradient-to-br ${project.color}`}>
+  return <div className={`relative aspect-[16/10] overflow-hidden ${project.color}`}>
     <div className="absolute inset-0 bg-[radial-gradient(circle_at_80%_20%,rgba(255,255,255,.2),transparent_24%),linear-gradient(135deg,rgba(255,255,255,.08),transparent_55%)]" />
-    <div className="absolute inset-5 border border-white/15" />
-    <span className="absolute left-7 top-7 text-[10px] tracking-[.24em] font-semibold text-white/65">{visual.kicker}</span>
-    <span className="absolute right-7 top-7 text-[10px] font-mono text-white/45">0{index + 1}</span>
-    <div className={`absolute -right-7 -bottom-12 h-44 w-44 border border-white/25 bg-dark/35 backdrop-blur-md ${visual.shape} flex items-center justify-center shadow-2xl`}>
-      <span className="font-display text-5xl font-bold tracking-tighter text-white/90">{visual.mark}</span>
+    <div className="absolute inset-5 border border-ink/15" />
+    <span className="absolute left-7 top-7 text-[10px] tracking-[.24em] font-semibold text-ink/90">{visual.kicker}</span>
+    <span className="absolute right-7 top-7 text-[10px] font-mono text-ink/75">0{index + 1}</span>
+    <div className={`absolute -right-7 -bottom-12 h-44 w-44 border border-ink/25 bg-dark/35 ${visual.shape} flex items-center justify-center shadow-2xl`}>
+      <span className="font-display text-5xl font-bold tracking-tighter text-ink/90">{visual.mark}</span>
     </div>
     <div className="absolute left-7 bottom-7 max-w-[68%]">
-      <p className="font-display text-3xl font-bold leading-[.88] tracking-[-.07em] text-white uppercase">{project.title.replace(/ Platform| App| System| Campaign| Pipeline| E-commerce/, '')}</p>
-      <p className="mt-3 text-[10px] font-medium uppercase tracking-[.16em] text-white/60">{visual.detail}</p>
+      <p className="font-display text-3xl font-bold leading-[.88] tracking-[-.07em] text-ink">{project.title.replace(/ Platform| App| System| Campaign| Pipeline| E-commerce/, '')}</p>
+      <p className="mt-3 text-[10px] font-medium tracking-[.16em] text-ink/90">{visual.detail}</p>
     </div>
-    <div className="absolute right-7 bottom-7 h-8 w-8 rounded-full border border-white/30 bg-white/10" />
+    <div className="absolute right-7 bottom-7 h-8 w-8 rounded-full border border-ink/30 bg-ink/10" />
   </div>;
 }
 
@@ -130,9 +130,9 @@ export default function Portfolio() {
           <p className="section-label mb-4">Our work</p>
           <h1 className="section-heading mb-6">
             Projects we're<br />
-            <span className="text-gradient">proud to share</span>
+            <span className="text-primary-dark">proud to share</span>
           </h1>
-          <p className="text-white/40 text-lg max-w-xl mx-auto leading-relaxed">
+          <p className="text-ink/75 text-lg max-w-xl mx-auto leading-relaxed">
             A selection of work across web development, mobile apps, automation, and digital marketing.
           </p>
         </Reveal>
@@ -148,8 +148,8 @@ export default function Portfolio() {
                 onClick={() => setActive(cat)}
                 className={`px-5 py-2 rounded-full text-sm font-medium transition-all duration-200 ${
                   active === cat
-                    ? 'bg-primary text-dark'
-                    : 'border border-white/10 text-white/50 hover:border-primary/40 hover:text-white'
+                    ? 'bg-primary text-white'
+                    : 'border border-ink/10 text-ink/75 hover:border-primary/40 hover:text-ink'
                 }`}
               >
                 {cat}
@@ -174,25 +174,25 @@ export default function Portfolio() {
               >
                 <div className="card-glass h-full overflow-hidden flex flex-col group cursor-pointer hover:-translate-y-1 transition-transform duration-500">
                   <CaseStudyVisual project={p} index={i} />
-                  <div className={`p-7 flex flex-col flex-1 bg-gradient-to-br ${p.color}`}>
+                  <div className={`p-7 flex flex-col flex-1 ${p.color}`}>
                   {/* Category tag */}
                   <span className="inline-block text-xs font-medium text-primary border border-primary/30 rounded-full px-3 py-1 mb-5 self-start">
                     {p.category}
                   </span>
 
-                  <h3 className="font-display font-bold text-white text-xl mb-3">{p.title}</h3>
-                  <p className="text-white/40 text-sm leading-relaxed mb-5 flex-1">{p.desc}</p>
+                  <h3 className="font-display font-bold text-ink text-xl mb-3">{p.title}</h3>
+                  <p className="text-ink/75 text-sm leading-relaxed mb-5 flex-1">{p.desc}</p>
 
                   {/* Result */}
-                  <div className="bg-white/5 rounded-xl px-4 py-3 mb-5">
-                    <p className="text-xs text-white/30 mb-0.5">Result</p>
+                  <div className="bg-ink/5 rounded-xl px-4 py-3 mb-5">
+                    <p className="text-xs text-ink/65 mb-0.5">Result</p>
                     <p className="text-primary text-sm font-semibold">{p.result}</p>
                   </div>
 
                   {/* Stack */}
                   <div className="flex flex-wrap gap-2 mb-5">
                     {p.stack.map(t => (
-                      <span key={t} className="text-xs text-white/30 border border-white/10 rounded-full px-3 py-1">{t}</span>
+                      <span key={t} className="text-xs text-ink/65 border border-ink/10 rounded-full px-3 py-1">{t}</span>
                     ))}
                   </div>
 

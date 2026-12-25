@@ -4,17 +4,19 @@ export default {
   theme: {
     extend: {
       colors: {
-        primary: '#0BCEAF',
-        'primary-dark': '#09A98E',
-        dark: '#0A0F1A',
+        primary: '#0A6B5C',
+        'primary-dark': '#075246',
+        ink: '#0F2A27',
+        paper: '#F6F8F7',
+        dark: '#0F2A27',
         'dark-2': '#111827',
         'dark-3': '#1A2235',
         light: '#F8FAFC',
-        muted: '#6B7280',
+        muted: '#4F625F',
       },
       fontFamily: {
-        display: ['Syne', 'sans-serif'],
-        body: ['Inter', 'sans-serif'],
+        display: ['Poppins', 'sans-serif'],
+        body: ['Source Sans 3', 'sans-serif'],
       },
       backgroundImage: {
         'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',

@@ -18,7 +18,7 @@ export const marketingChannels = [
       { title: 'Local SEO for Nigerian businesses', desc: 'Optimised Google Business profiles, local citation building, and location-specific content for businesses serving specific cities or regions.' },
     ],
     results: ['+320% organic traffic in 6 months', '1st page rankings for 40+ target keywords', '65% increase in organic leads'],
-    color: 'from-cyan-500/20 to-blue-500/10',
+    color: '',
     accentColor: 'text-cyan-400',
   },
   {
@@ -38,7 +38,7 @@ export const marketingChannels = [
       { title: 'Transparent reporting', desc: 'Monthly reports showing cost per click, cost per conversion, ROAS, and exactly what your budget achieved — in plain language.' },
     ],
     results: ['4.8× average ROAS for e-commerce clients', '-42% cost per lead in 90 days', '300% increase in qualified enquiries'],
-    color: 'from-blue-500/20 to-indigo-500/10',
+    color: '',
     accentColor: 'text-blue-400',
   },
   {
@@ -58,7 +58,7 @@ export const marketingChannels = [
       { title: 'Data-led iteration', desc: 'Monthly analytics reviews to understand what content resonates and continuously improve the strategy based on real performance data.' },
     ],
     results: ['12× follower growth in 4 months', '40% lower CPM than industry average', '3× engagement rate improvement'],
-    color: 'from-violet-500/20 to-purple-500/10',
+    color: '',
     accentColor: 'text-violet-400',
   },
   {
@@ -78,7 +78,7 @@ export const marketingChannels = [
       { title: 'Repurposed across channels', desc: 'One strong article becomes social posts, email newsletter content, and LinkedIn thought leadership. Maximum ROI per piece of content created.' },
     ],
     results: ['+180% blog organic traffic in 3 months', '3× increase in time-on-site', '60 qualified leads from content monthly'],
-    color: 'from-amber-500/20 to-yellow-500/10',
+    color: '',
     accentColor: 'text-amber-400',
   },
   {
@@ -98,7 +98,7 @@ export const marketingChannels = [
       { title: 'List health and deliverability', desc: 'Regular list cleaning, bounce management, and domain health monitoring to ensure your emails land in inboxes, not spam folders.' },
     ],
     results: ['+180% email revenue via automation', '42% average open rate (vs 21% industry avg)', '8× ROI on email investment'],
-    color: 'from-emerald-500/20 to-green-500/10',
+    color: '',
     accentColor: 'text-emerald-400',
   },
   {
@@ -118,7 +118,7 @@ export const marketingChannels = [
       { title: 'Full campaign tracking', desc: 'UTM links, promo codes, and post-campaign analytics to measure reach, engagement, clicks, and conversions from every partnership.' },
     ],
     results: ['6× more engagement vs paid ads', '35% lower cost-per-acquisition vs PPC', '200% brand search increase post-campaign'],
-    color: 'from-pink-500/20 to-rose-500/10',
+    color: '',
     accentColor: 'text-pink-400',
   },
   {
@@ -138,7 +138,7 @@ export const marketingChannels = [
       { title: 'Accurate attribution and tracking', desc: 'Reliable tracking setup so every conversion is correctly attributed, commissions are fair, and your data is trustworthy.' },
     ],
     results: ['30% of e-commerce revenue from affiliates', '120 active affiliates in 6 months', 'Zero attribution disputes with proper tracking'],
-    color: 'from-teal-500/20 to-cyan-500/10',
+    color: '',
     accentColor: 'text-teal-400',
   },
   {
@@ -158,7 +158,7 @@ export const marketingChannels = [
       { title: 'Continuous improvement cycle', desc: 'CRO is not a one-time project. We run ongoing testing cycles, building on wins and learning from losses month after month.' },
     ],
     results: ['+38% checkout completion rate', '-28% form abandonment', '2.4× landing page conversion rate'],
-    color: 'from-orange-500/20 to-amber-500/10',
+    color: '',
     accentColor: 'text-orange-400',
   },
   {
@@ -178,7 +178,7 @@ export const marketingChannels = [
       { title: 'Crisis response preparation', desc: 'For serious reputation threats — viral complaints, press coverage, coordinated attacks — we provide rapid response strategy and content to mitigate damage.' },
     ],
     results: ['4.7★ average Google rating (up from 3.2★)', '60% increase in review volume', '3× improvement in review-to-visit conversion'],
-    color: 'from-yellow-500/20 to-orange-500/10',
+    color: '',
     accentColor: 'text-yellow-400',
   },
   {
@@ -198,7 +198,7 @@ export const marketingChannels = [
       { title: 'Profitable scaling', desc: 'We focus on ROAS and profit margin, not just revenue. Scaling ad spend only when unit economics justify it.' },
     ],
     results: ['₦12M revenue in first quarter', '4.2× ROAS on Shopping campaigns', '18% abandoned cart recovery rate'],
-    color: 'from-rose-500/20 to-pink-500/10',
+    color: '',
     accentColor: 'text-rose-400',
   },
   {
@@ -218,7 +218,7 @@ export const marketingChannels = [
       { title: 'Video audience retargeting', desc: 'Viewers who watched 50% or more of your video are warm prospects. We build retargeting audiences from video views and serve them follow-up campaigns.' },
     ],
     results: ['500K+ video views in 90 days', '35% lower CPV vs industry average', '12% video-to-lead conversion on landing page'],
-    color: 'from-red-500/20 to-rose-500/10',
+    color: '',
     accentColor: 'text-red-400',
   },
   {
@@ -238,7 +238,7 @@ export const marketingChannels = [
       { title: 'Monthly insight reports', desc: 'Plain-language monthly reports that summarise what happened, why it happened, and exactly what we recommend doing in the next 30 days.' },
     ],
     results: ['100% conversion tracking accuracy', '4 hours saved per week on manual reporting', 'Clear attribution for 95% of conversions'],
-    color: 'from-indigo-500/20 to-violet-500/10',
+    color: '',
     accentColor: 'text-indigo-400',
   },
 ];

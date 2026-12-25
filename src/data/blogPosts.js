@@ -6,7 +6,7 @@ export const posts = [
     excerpt: "A one-second delay in page load time can cut conversions by 7%. Here's how to diagnose and fix the biggest performance killers on your site.",
     date: "May 28, 2025",
     readTime: "6 min",
-    color: "from-cyan-500/10 to-blue-500/5",
+    color: "",
     content: [
       {
         type: "intro",
@@ -77,7 +77,7 @@ export const posts = [
     excerpt: "Not a developer comparison — a practical guide to help you decide which framework makes more sense for your app and your budget.",
     date: "May 14, 2025",
     readTime: "8 min",
-    color: "from-violet-500/10 to-purple-500/5",
+    color: "",
     content: [
       {
         type: "intro",
@@ -138,7 +138,7 @@ export const posts = [
     excerpt: "A behind-the-scenes look at an automation project that saved 30 hours per week and increased lead follow-up speed by 10×.",
     date: "April 30, 2025",
     readTime: "7 min",
-    color: "from-amber-500/10 to-orange-500/5",
+    color: "",
     content: [
       {
         type: "intro",
@@ -194,7 +194,7 @@ export const posts = [
     excerpt: "The SEO tactics that move the needle for local and regional businesses in Nigeria — from Google Business to niche content clusters.",
     date: "April 15, 2025",
     readTime: "10 min",
-    color: "from-emerald-500/10 to-teal-500/5",
+    color: "",
     content: [
       {
         type: "intro",
@@ -257,7 +257,7 @@ export const posts = [
     excerpt: "Google Ads can work on a small budget in Nigeria — if you set it up correctly. Here's a practical guide for Nigerian business owners running their first campaign.",
     date: "Jul 28, 2025",
     readTime: "9 min",
-    color: "from-yellow-500/20 to-amber-500/10",
+    color: "",
     content: [
       {
         type: "intro",
@@ -478,7 +478,7 @@ export const posts = [
     excerpt: "Not every business needs an app. Here's an honest framework to decide whether a mobile app will genuinely help your growth — or just drain your budget.",
     date: "March 10, 2025",
     readTime: "5 min",
-    color: "from-blue-500/10 to-indigo-500/5",
+    color: "",
     content: [
       {
         type: "intro",
@@ -536,7 +536,7 @@ export const posts = [
     excerpt: "Looking for a web design company in Uyo? Here's how to find the right one, what to pay, and the questions to ask before you sign anything.",
     date: "Jun 16, 2025",
     readTime: "7 min",
-    color: "from-cyan-500/20 to-blue-500/10",
+    color: "",
     content: [
       {
         type: "intro",
@@ -706,7 +706,7 @@ export const posts = [
     excerpt: "Website pricing in Nigeria is all over the place. Here's an honest breakdown of what different types of websites actually cost — and why the cheapest option usually isn't.",
     date: "Jun 23, 2025",
     readTime: "8 min",
-    color: "from-violet-500/20 to-purple-500/10",
+    color: "",
     content: [
       {
         type: "intro",
@@ -955,7 +955,7 @@ export const posts = [
     excerpt: "Finding a reliable digital marketing agency in Akwa Ibom is harder than it should be. Here's what to look for, what to avoid, and how to choose the right partner for your business.",
     date: "Jun 30, 2025",
     readTime: "6 min",
-    color: "from-emerald-500/20 to-teal-500/10",
+    color: "",
     content: [
       {
         type: "intro",
@@ -1114,7 +1114,7 @@ export const posts = [
     excerpt: "Still running your Uyo business without a website? Here's what it's costing you — and why 2025 is the year to change that.",
     date: "Jul 7, 2025",
     readTime: "5 min",
-    color: "from-amber-500/20 to-orange-500/10",
+    color: "",
     content: [
       {
         type: "intro",
@@ -1251,7 +1251,7 @@ export const posts = [
     excerpt: "Most Nigerian business owners are wasting hours every week on tasks a computer could do in seconds. Here's what web automation is and how to use it to get that time back.",
     date: "Jul 14, 2025",
     readTime: "7 min",
-    color: "from-blue-500/20 to-indigo-500/10",
+    color: "",
     content: [
       {
         type: "intro",
@@ -1476,7 +1476,7 @@ export const posts = [
     excerpt: "Choosing between React Native and Flutter for your Nigerian startup's mobile app? Here's an honest comparison based on what actually matters for your situation.",
     date: "Jul 21, 2025",
     readTime: "8 min",
-    color: "from-rose-500/20 to-pink-500/10",
+    color: "",
     content: [
       {
         type: "intro",
@@ -1704,7 +1704,7 @@ export const posts = [
     excerpt: "SEO is the highest-ROI marketing channel for most Nigerian businesses — but most don't know where to start. This complete guide covers everything you need to know.",
     date: "Aug 4, 2025",
     readTime: "10 min",
-    color: "from-indigo-500/20 to-violet-500/10",
+    color: "",
     content: [
       {
         type: "intro",
@@ -2008,7 +2008,7 @@ export const posts = [
     excerpt: "Most businesses pick an agency based on a good pitch. Here's the due-diligence process that actually predicts whether an agency will deliver — before you sign anything.",
     date: "Jul 19, 2026",
     readTime: "7 min",
-    color: "from-teal-500/15 to-cyan-500/5",
+    color: "",
     content: [
       {
         type: "intro",
@@ -2084,7 +2084,7 @@ export const posts = [
     excerpt: "Most marketing automation content is written for US and European businesses using tools that don't fit the Nigerian market. Here's what actually works — and what to automate first.",
     date: "Jul 19, 2026",
     readTime: "7 min",
-    color: "from-amber-500/15 to-orange-500/5",
+    color: "",
     content: [
       {
         type: "intro",
@@ -2141,7 +2141,7 @@ export const posts = [
     excerpt: "Most Nigerian agencies won't publish pricing. Here's a realistic breakdown of what SEO, social media, PPC, and full-service retainers actually cost in 2026, so you can budget before the first call.",
     date: "Jul 19, 2026",
     readTime: "6 min",
-    color: "from-emerald-500/15 to-lime-500/5",
+    color: "",
     content: [
       {
         type: "intro",
@@ -2212,7 +2212,7 @@ export const posts = [
     excerpt: "Most outsourcing content talks in vague percentages. Here's an actual side-by-side of what a website, app, or dev retainer costs from a US agency versus a Nigeria-based team — with real numbers.",
     date: "Jul 19, 2026",
     readTime: "7 min",
-    color: "from-sky-500/15 to-blue-500/5",
+    color: "",
     content: [
       {
         type: "intro",
