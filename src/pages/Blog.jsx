@@ -3,7 +3,6 @@ import { ArrowRight, Clock } from 'lucide-react';
 import Reveal from '../components/Reveal';
 import SEO from '../components/SEO';
 import { posts, categoryColors } from '../data/blogPosts';
-import Illustration, { categoryToIllustration } from '../components/Illustrations';
 import { buildBreadcrumbSchema } from '../data/structuredData';
 
 export default function Blog() {
@@ -26,14 +25,12 @@ export default function Blog() {
         ])}
       />
       {/* Hero */}
-      <section className="max-w-5xl mx-auto px-6 pb-16 text-center">
+      <section className="max-w-5xl mx-auto px-6 pb-12">
         <Reveal>
-          <p className="section-label mb-4">Insights</p>
           <h1 className="section-heading mb-6">
-            Thinking out loud on<br />
-            <span className="text-primary-dark">tech and growth</span>
+            Guides on technology and growth
           </h1>
-          <p className="text-ink/75 text-lg max-w-xl mx-auto leading-relaxed">
+          <p className="text-ink/75 text-lg max-w-xl leading-relaxed">
             Practical guides, honest takes, and real-world lessons from building digital products and running campaigns for over six years.
           </p>
         </Reveal>
@@ -43,7 +40,7 @@ export default function Blog() {
       <section className="max-w-6xl mx-auto px-6 pb-10">
         <Reveal>
           <div className={`card-glass p-10 ${featured.color} rounded-2xl`}>
-            <div className="grid lg:grid-cols-2 gap-8 items-center">
+            <div className="grid gap-8 items-center">
               <div>
                 <span className={`inline-block text-xs font-medium border rounded-full px-3 py-1 mb-4 ${categoryColors[featured.category] || 'text-primary border-primary/30 bg-primary/5'}`}>
                   {featured.category}
@@ -60,9 +57,6 @@ export default function Blog() {
                 <Link to={`/blog/${featured.slug}`} className="btn-primary">
                   Read article <ArrowRight size={15} />
                 </Link>
-              </div>
-              <div className="aspect-[4/3] rounded-xl bg-ink/5 border border-ink/5 overflow-hidden relative">
-                <Illustration variant={categoryToIllustration(featured.category)} className="w-full h-full" />
               </div>
             </div>
           </div>
@@ -94,7 +88,6 @@ export default function Blog() {
                 <Reveal key={post.slug} delay={i * 0.08}>
                   <Link to={`/blog/${post.slug}`} className="block group h-full">
                     <div className={`card-glass p-7 h-full flex flex-col  group-hover:border-primary/30 transition-all duration-300`}>
-                      <div className="aspect-[16/9] rounded-lg bg-ink/5 border border-ink/5 overflow-hidden mb-5 -mt-1"><Illustration variant={categoryToIllustration(post.category)} className="w-full h-full" /></div>
                       <h3 className="font-display font-bold text-ink text-lg mb-3 leading-tight flex-1 group-hover:text-primary/90 transition-colors">
                         {post.title}
                       </h3>
@@ -114,7 +107,7 @@ export default function Blog() {
 
       {/* Newsletter */}
       <section className="bg-white border-t border-ink/5 py-24">
-        <div className="max-w-xl mx-auto px-6 text-center">
+        <div className="max-w-xl px-6 text-center">
           <Reveal>
             <p className="section-label mb-4">Stay sharp</p>
             <h2 className="font-display text-3xl font-bold text-ink mb-4">Get new articles in your inbox</h2>
@@ -123,7 +116,7 @@ export default function Blog() {
               <input
                 type="email"
                 placeholder="your@email.com"
-                className="flex-1 bg-ink/5 border border-ink/10 rounded-full px-5 py-3 text-sm text-ink placeholder-white/20 focus:outline-none focus:border-primary/50 transition-colors"
+                className="flex-1 bg-ink/5 border border-ink/10 rounded-full px-5 py-3 text-sm text-ink placeholder-ink/40 focus:outline-none focus:border-primary/50 transition-colors"
               />
               <button className="btn-primary px-6 py-3 text-sm whitespace-nowrap">Subscribe</button>
             </div>

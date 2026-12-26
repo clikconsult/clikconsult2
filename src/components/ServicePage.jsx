@@ -1,8 +1,7 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, CheckCircle } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import Reveal from '../components/Reveal';
 import SEO from './SEO';
-import Illustration from './Illustrations';
 import { buildBreadcrumbSchema, buildFaqSchema } from '../data/structuredData';
 
 export default function ServicePage({ hero, overview, features, process, faqs, related, seo, illustration = 'webdev' }) {
@@ -21,9 +20,8 @@ export default function ServicePage({ hero, overview, features, process, faqs, r
         ]}
       />
       {/* Hero */}
-      <section className="max-w-6xl mx-auto px-6 pb-24 grid lg:grid-cols-2 gap-12 items-center">
+      <section className="max-w-6xl mx-auto px-6 pb-20">
         <Reveal>
-          <p className="section-label mb-4">{hero.label}</p>
           <h1 className="section-heading mb-6 max-w-3xl">{hero.heading}</h1>
           <p className="text-ink/75 text-lg max-w-2xl leading-relaxed mb-10">{hero.subheading}</p>
           <div className="flex flex-wrap gap-4">
@@ -31,91 +29,70 @@ export default function ServicePage({ hero, overview, features, process, faqs, r
             <Link to="/portfolio" className="btn-outline px-7 py-3.5">See Our Work</Link>
           </div>
         </Reveal>
-        <Reveal delay={0.15}><div className="aspect-square max-w-md mx-auto rounded-2xl bg-white border border-ink/5 relative overflow-hidden"><div className="absolute inset-0" /><Illustration variant={illustration} className="relative z-10 w-full h-full" /></div></Reveal>
       </section>
 
       {/* Overview */}
       <section className="bg-white border-y border-ink/5 py-24">
         <div className="max-w-6xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
           <Reveal>
-            <p className="section-label mb-4">What's included</p>
             <h2 className="font-display text-3xl font-bold text-ink mb-5 leading-tight">{overview.heading}</h2>
             <p className="text-ink/75 leading-relaxed">{overview.body}</p>
           </Reveal>
-          <div className="grid grid-cols-2 gap-3">
-            {overview.bullets.map((b, i) => (
-              <Reveal key={b} delay={i * 0.06}>
-                <div className="flex items-start gap-3 bg-ink/3 border border-ink/5 rounded-xl p-4">
-                  <CheckCircle size={15} className="text-primary shrink-0 mt-0.5" />
-                  <span className="text-ink/90 text-sm">{b}</span>
-                </div>
-              </Reveal>
+          <ul className="border-t border-ink/15">
+            {overview.bullets.map((b) => (
+              <li key={b} className="border-b border-ink/15 py-3">{b}</li>
             ))}
-          </div>
+          </ul>
         </div>
       </section>
 
       {/* Features */}
-      <section className="py-28 max-w-6xl mx-auto px-6">
+      <section className="py-20 max-w-6xl mx-auto px-6">
         <Reveal>
-          <p className="section-label mb-4">Why it matters</p>
-          <h2 className="section-heading mb-16">Key benefits</h2>
+          <h2 className="section-heading mb-10">Key benefits</h2>
         </Reveal>
-        <div className="grid md:grid-cols-3 gap-5">
-          {features.map((f, i) => (
-            <Reveal key={f.title} delay={i * 0.08}>
-              <div className="card-glass p-8 h-full">
-                <div className="w-11 h-11 rounded-xl bg-primary/10 flex items-center justify-center mb-5">
-                  <f.icon size={20} className="text-primary" />
-                </div>
-                <h3 className="font-display font-bold text-ink mb-2">{f.title}</h3>
-                <p className="text-ink/75 text-sm leading-relaxed">{f.desc}</p>
-              </div>
-            </Reveal>
+        <div className="grid md:grid-cols-3 gap-8">
+          {features.map((f) => (
+            <div key={f.title} className="border-t-2 border-ink pt-4">
+              <h3 className="font-display font-semibold text-ink text-lg mb-2">{f.title}</h3>
+              <p className="text-muted">{f.desc}</p>
+            </div>
           ))}
         </div>
       </section>
 
       {/* Process */}
-      <section className="bg-white border-y border-ink/5 py-28">
+      <section className="bg-white border-y border-ink/5 py-20">
         <div className="max-w-6xl mx-auto px-6">
           <Reveal>
-            <p className="section-label mb-4">Our approach</p>
-            <h2 className="section-heading mb-16">How we deliver</h2>
+            <h2 className="section-heading mb-10">How we deliver</h2>
           </Reveal>
-          <div className="space-y-5">
+          <ol className="max-w-3xl">
             {process.map((step, i) => (
-              <Reveal key={step.title} delay={i * 0.07}>
-                <div className="card-glass p-7 flex flex-col md:flex-row gap-6 items-start">
-                  <div className="w-12 h-12 rounded-full border border-primary/40 flex items-center justify-center text-primary font-bold font-display shrink-0">
-                    {String(i + 1).padStart(2, '0')}
-                  </div>
-                  <div>
-                    <h3 className="font-display font-bold text-ink text-lg mb-2">{step.title}</h3>
-                    <p className="text-ink/75 text-sm leading-relaxed">{step.desc}</p>
-                  </div>
+              <li key={step.title} className="grid grid-cols-[2.5rem_1fr] border-t border-ink/15 py-6">
+                <span className="font-display font-semibold text-ink text-xl">{i + 1}</span>
+                <div>
+                  <h3 className="font-display font-semibold text-ink text-lg mb-1">{step.title}</h3>
+                  <p className="text-muted">{step.desc}</p>
                 </div>
-              </Reveal>
+              </li>
             ))}
-          </div>
+          </ol>
         </div>
       </section>
 
       {/* FAQs */}
       {faqs && (
-        <section className="py-28 max-w-3xl mx-auto px-6">
+        <section className="py-20 max-w-3xl mx-auto px-6">
           <Reveal>
-            <p className="section-label mb-4">Questions</p>
-            <h2 className="section-heading mb-16">Common questions</h2>
+            <h2 className="section-heading mb-10">Common questions</h2>
           </Reveal>
-          <div className="space-y-4">
-            {faqs.map((faq, i) => (
-              <Reveal key={faq.q} delay={i * 0.06}>
-                <div className="card-glass p-6">
-                  <h4 className="font-semibold text-ink mb-3">{faq.q}</h4>
-                  <p className="text-ink/75 text-sm leading-relaxed">{faq.a}</p>
-                </div>
-              </Reveal>
+          <div className="border-t border-ink/15">
+            {faqs.map((faq) => (
+              <div key={faq.q} className="border-b border-ink/15 py-5">
+                <h3 className="font-semibold mb-2">{faq.q}</h3>
+                <p className="text-muted">{faq.a}</p>
+              </div>
             ))}
           </div>
         </section>

@@ -2,7 +2,6 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, Target, Eye, Heart } from 'lucide-react';
 import Reveal from '../components/Reveal';
 import SEO from '../components/SEO';
-import Illustration from '../components/Illustrations';
 
 const team = [
   { name: 'Akan Udoette', role: 'Founder & CEO', bio: 'Full-stack developer and strategist with 6+ years building digital products for businesses across Africa and beyond.' },

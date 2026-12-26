@@ -2274,8 +2274,8 @@ export const posts = [
 ];
 
 export const categoryColors = {
-  'Web Development': 'text-cyan-400 border-cyan-400/30 bg-cyan-400/5',
-  'Mobile Development': 'text-violet-400 border-violet-400/30 bg-violet-400/5',
-  'Automation': 'text-amber-400 border-amber-400/30 bg-amber-400/5',
-  'Digital Marketing': 'text-emerald-400 border-emerald-400/30 bg-emerald-400/5',
+  'Web Development': 'text-primary border-ink/20 bg-white',
+  'Mobile Development': 'text-primary border-ink/20 bg-white',
+  'Automation': 'text-primary border-ink/20 bg-white',
+  'Digital Marketing': 'text-primary border-ink/20 bg-white',
 };

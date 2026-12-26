@@ -3,7 +3,6 @@ import { ArrowRight, TrendingUp, BarChart2, PieChart } from 'lucide-react';
 import Reveal from '../../components/Reveal';
 import SEO from '../../components/SEO';
 import { marketingChannels } from '../../data/marketingChannels';
-import Illustration from '../../components/Illustrations';
 import { buildBreadcrumbSchema } from '../../data/structuredData';
 
 const results = [
@@ -26,7 +25,7 @@ export default function DigitalMarketing() {
         ])}
       />
       {/* Hero */}
-      <section className="max-w-6xl mx-auto px-6 pb-24 grid lg:grid-cols-2 gap-12 items-center">
+      <section className="max-w-6xl mx-auto px-6 pb-24">
         <Reveal>
           <p className="section-label mb-4">Digital Marketing</p>
           <h1 className="section-heading mb-6 max-w-3xl">
@@ -41,7 +40,6 @@ export default function DigitalMarketing() {
             <Link to="/portfolio" className="btn-outline px-7 py-3.5">See Our Results</Link>
           </div>
         </Reveal>
-        <Reveal delay={0.15}><div className="aspect-square max-w-md mx-auto rounded-2xl bg-white border border-ink/5 relative overflow-hidden"><div className="absolute inset-0" /><Illustration variant="marketing" className="relative z-10 w-full h-full" /></div></Reveal>
       </section>
 
       {/* Results bar */}

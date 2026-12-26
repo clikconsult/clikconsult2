@@ -137,7 +137,7 @@ export default function Footer() {
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="Your email"
                   disabled={status === 'loading'}
-                  className="flex-1 bg-ink/5 border border-ink/10 rounded-full px-4 py-2 text-sm text-ink placeholder-white/20 focus:outline-none focus:border-primary/50 disabled:opacity-50"
+                  className="flex-1 bg-ink/5 border border-ink/10 rounded-full px-4 py-2 text-sm text-ink placeholder-ink/40 focus:outline-none focus:border-primary/50 disabled:opacity-50"
                 />
                 <button
                   type="submit"

@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Mail, Phone, MapPin, Clock, Send, CheckCircle, MessageSquare, CalendarDays } from 'lucide-react';
+import { Send, CheckCircle, MessageSquare, CalendarDays } from 'lucide-react';
 import Reveal from '../components/Reveal';
 import SEO from '../components/SEO';
 import CalendlyEmbed from '../components/CalendlyEmbed';
@@ -54,88 +54,47 @@ export default function Contact() {
         description="Get in touch with Clikconsult. We reply within 24 hours. Book a free consultation for web design, mobile apps, digital marketing, or automation services in Nigeria."
         path="/contact"
       />
-      {/* Hero */}
-      <section className="max-w-4xl mx-auto px-6 pb-16 text-center">
-        <Reveal>
-          <p className="section-label mb-4">Get in touch</p>
-          <h1 className="section-heading mb-6">
-            Let's talk about<br />
-            <span className="text-primary-dark">your project</span>
-          </h1>
-          <p className="text-ink/75 text-lg max-w-xl mx-auto leading-relaxed">
-            Tell us what you're working on. We'll come back within 24 hours with an honest assessment and next steps.
-          </p>
-        </Reveal>
+      <section className="max-w-6xl mx-auto px-6 pb-12">
+        <h1 className="section-heading mb-4">Tell us about your project</h1>
+        <p className="text-muted text-lg max-w-xl">We’ll come back within 24 hours on business days with an honest assessment and next steps.</p>
       </section>
 
-      <section className="max-w-6xl mx-auto px-6 pb-28 grid lg:grid-cols-3 gap-10">
-        {/* Contact info */}
-        <div className="space-y-6">
-          <Reveal>
-            <div className="card-glass p-6">
-              <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center mb-4">
-                <Mail size={18} className="text-primary" />
-              </div>
-              <p className="text-ink font-medium text-sm mb-1">Email us</p>
-              <a href="mailto:contact@clikconsult.com.ng" className="text-ink/75 text-sm hover:text-primary transition-colors">
-                contact@clikconsult.com.ng
-              </a>
-            </div>
-          </Reveal>
-
-          <Reveal delay={0.1}>
-            <div className="card-glass p-6">
-              <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center mb-4">
-                <Phone size={18} className="text-primary" />
-              </div>
-              <p className="text-ink font-medium text-sm mb-1">Call or WhatsApp</p>
-              <a href="tel:+2349038544515" className="text-ink/75 text-sm hover:text-primary transition-colors">
-                +234 903 854 4515
-              </a>
-            </div>
-          </Reveal>
-
-          <Reveal delay={0.15}>
-            <div className="card-glass p-6">
-              <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center mb-4">
-                <MapPin size={18} className="text-primary" />
-              </div>
-              <p className="text-ink font-medium text-sm mb-1">Location</p>
-              <p className="text-ink/75 text-sm">Uyo, Nigeria<br />Remote-first — we work globally</p>
-            </div>
-          </Reveal>
-
-          <Reveal delay={0.2}>
-            <div className="card-glass p-6">
-              <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center mb-4">
-                <Clock size={18} className="text-primary" />
-              </div>
-              <p className="text-ink font-medium text-sm mb-1">Response time</p>
-              <p className="text-ink/75 text-sm">We reply to all enquiries within 24 hours on business days.</p>
-            </div>
-          </Reveal>
-
-          <Reveal delay={0.25}>
-            <div className="card-glass p-6 border-primary/20">
-              <p className="text-ink font-medium text-sm mb-2">Free consultation</p>
-              <p className="text-ink/75 text-xs leading-relaxed">
-                Not sure where to start? Book a free 30-minute discovery call and we'll help you figure out exactly what you need.
-              </p>
-            </div>
-          </Reveal>
-        </div>
+      <section className="max-w-6xl mx-auto px-6 pb-24 grid lg:grid-cols-3 gap-10">
+        {/* Contact info, after the form on phones */}
+        <dl className="order-2 lg:order-1 border-t border-ink/15 self-start">
+          <div className="border-b border-ink/15 py-4">
+            <dt className="font-semibold">Email</dt>
+            <dd className="text-muted break-words"><a className="underline" href="mailto:contact@clikconsult.com.ng">contact@clikconsult.com.ng</a></dd>
+          </div>
+          <div className="border-b border-ink/15 py-4">
+            <dt className="font-semibold">Call or WhatsApp</dt>
+            <dd className="text-muted break-words"><a className="underline" href="tel:+2349038544515">+234 903 854 4515</a></dd>
+          </div>
+          <div className="border-b border-ink/15 py-4">
+            <dt className="font-semibold">Office</dt>
+            <dd className="text-muted break-words">10 Brook Street, Uyo, Akwa Ibom State. We also work remotely.</dd>
+          </div>
+          <div className="border-b border-ink/15 py-4">
+            <dt className="font-semibold">Response time</dt>
+            <dd className="text-muted break-words">Within 24 hours on business days.</dd>
+          </div>
+          <div className="border-b border-ink/15 py-4">
+            <dt className="font-semibold">Free consultation</dt>
+            <dd className="text-muted break-words">Not sure where to start? Book a free 30-minute discovery call.</dd>
+          </div>
+        </dl>
 
         {/* Form */}
-        <div className="lg:col-span-2">
+        <div className="order-1 lg:order-2 lg:col-span-2">
           <Reveal delay={0.1}>
-            <div className="card-glass p-8 md:p-10">
+            <div className="bg-white border border-ink/15 rounded-lg p-5 md:p-10">
               {/* Tab switcher */}
               <div className="flex gap-2 mb-8 p-1 bg-ink/5 rounded-xl border border-ink/10 w-fit">
                 <button
                   type="button"
                   onClick={() => setActiveTab('form')}
                   className={`flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-medium transition-colors ${
-                    activeTab === 'form' ? 'bg-primary text-white' : 'text-ink/75 hover:text-white'
+                    activeTab === 'form' ? 'bg-primary text-white' : 'text-ink/75 hover:text-ink'
                   }`}
                 >
                   <MessageSquare size={15} />
@@ -145,7 +104,7 @@ export default function Contact() {
                   type="button"
                   onClick={() => setActiveTab('calendar')}
                   className={`flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-medium transition-colors ${
-                    activeTab === 'calendar' ? 'bg-primary text-white' : 'text-ink/75 hover:text-white'
+                    activeTab === 'calendar' ? 'bg-primary text-white' : 'text-ink/75 hover:text-ink'
                   }`}
                 >
                   <CalendarDays size={15} />
@@ -176,7 +135,7 @@ export default function Contact() {
                         value={form.name}
                         onChange={handle}
                         placeholder="Your full name"
-                        className="w-full bg-ink/5 border border-ink/10 rounded-xl px-4 py-3 text-sm text-ink placeholder-white/20 focus:outline-none focus:border-primary/50 transition-colors"
+                        className="w-full bg-white border border-ink/30 rounded-md px-4 py-3 text-sm text-ink placeholder-ink/40 focus:outline-none focus:border-primary/50 transition-colors"
                       />
                     </div>
                     <div>
@@ -188,7 +147,7 @@ export default function Contact() {
                         value={form.email}
                         onChange={handle}
                         placeholder="your@email.com"
-                        className="w-full bg-ink/5 border border-ink/10 rounded-xl px-4 py-3 text-sm text-ink placeholder-white/20 focus:outline-none focus:border-primary/50 transition-colors"
+                        className="w-full bg-white border border-ink/30 rounded-md px-4 py-3 text-sm text-ink placeholder-ink/40 focus:outline-none focus:border-primary/50 transition-colors"
                       />
                     </div>
                   </div>
@@ -201,7 +160,7 @@ export default function Contact() {
                         value={form.phone}
                         onChange={handle}
                         placeholder="+234 800 000 000"
-                        className="w-full bg-ink/5 border border-ink/10 rounded-xl px-4 py-3 text-sm text-ink placeholder-white/20 focus:outline-none focus:border-primary/50 transition-colors"
+                        className="w-full bg-white border border-ink/30 rounded-md px-4 py-3 text-sm text-ink placeholder-ink/40 focus:outline-none focus:border-primary/50 transition-colors"
                       />
                     </div>
                     <div>
@@ -211,7 +170,7 @@ export default function Contact() {
                         required
                         value={form.service}
                         onChange={handle}
-                        className="w-full bg-ink/5 border border-ink/10 rounded-xl px-4 py-3 text-sm text-ink focus:outline-none focus:border-primary/50 transition-colors appearance-none"
+                        className="w-full bg-white border border-ink/30 rounded-md px-4 py-3 text-sm text-ink focus:outline-none focus:border-primary/50 transition-colors"
                       >
                         <option value="" className="bg-paper">Select a service...</option>
                         {services.map(s => (
@@ -227,7 +186,7 @@ export default function Contact() {
                       name="budget"
                       value={form.budget}
                       onChange={handle}
-                      className="w-full bg-ink/5 border border-ink/10 rounded-xl px-4 py-3 text-sm text-ink focus:outline-none focus:border-primary/50 transition-colors appearance-none"
+                      className="w-full bg-white border border-ink/30 rounded-md px-4 py-3 text-sm text-ink focus:outline-none focus:border-primary/50 transition-colors"
                     >
                       <option value="" className="bg-paper">Select a range...</option>
                       {['Under ₦200,000', '₦200,000 – ₦500,000', '₦500,000 – ₦1,000,000', '₦1,000,000 – ₦5,000,000', '₦5,000,000+', 'Not sure yet'].map(b => (
@@ -245,12 +204,12 @@ export default function Contact() {
                       value={form.message}
                       onChange={handle}
                       placeholder="What are you trying to build or achieve? The more detail, the better."
-                      className="w-full bg-ink/5 border border-ink/10 rounded-xl px-4 py-3 text-sm text-ink placeholder-white/20 focus:outline-none focus:border-primary/50 transition-colors resize-none"
+                      className="w-full bg-white border border-ink/30 rounded-md px-4 py-3 text-sm text-ink placeholder-ink/40 focus:outline-none focus:border-primary/50 transition-colors resize-none"
                     />
                   </div>
 
                   {error && (
-                    <p className="text-red-400 text-sm text-center">{error}</p>
+                    <p className="text-red-700 text-sm text-center">{error}</p>
                   )}
 
                   <button

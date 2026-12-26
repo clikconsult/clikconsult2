@@ -4,7 +4,6 @@ import { motion } from 'framer-motion';
 import Reveal from '../../components/Reveal';
 import SEO from '../../components/SEO';
 import { posts, categoryColors } from '../../data/blogPosts';
-import Illustration, { categoryToIllustration } from '../../components/Illustrations';
 import { buildBreadcrumbSchema, buildArticleSchema } from '../../data/structuredData';
 
 function ContentBlock({ block }) {
@@ -135,24 +134,6 @@ export default function BlogPost() {
           <span className="text-ink/65">By Akan Udoette</span>
         </div>
       </motion.section>
-
-      {/* Hero banner */}
-      <div className="max-w-3xl mx-auto px-6 mb-12">
-        <motion.div
-          initial={{ opacity: 0, scale: 0.98 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.5, delay: 0.1 }}
-          className={`aspect-[16/7] rounded-2xl  border border-ink/5 flex items-center justify-center overflow-hidden relative`}
-        >
-          <div className="absolute inset-0" />
-          <Illustration variant={categoryToIllustration(post.category)} className="absolute inset-0 w-full h-full opacity-90" />
-          <div className="absolute bottom-6 left-8">
-            <span className={`text-xs font-medium border rounded-full px-3 py-1 ${categoryColors[post.category] || 'text-primary border-primary/30 bg-primary/5'}`}>
-              {post.category}
-            </span>
-          </div>
-        </motion.div>
-      </div>
 
       {/* Article body */}
       <article className="max-w-3xl mx-auto px-6 pb-16">
