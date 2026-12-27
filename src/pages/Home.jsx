@@ -29,37 +29,29 @@ export default function Home() {
         path="/"
       />
       {/* Hero */}
-      <section className="max-w-6xl mx-auto px-6 pt-36 pb-16 md:pt-44 md:pb-24 grid lg:grid-cols-[1.4fr_1fr] gap-12 lg:gap-20 items-end">
-        <div>
-          <h1 className="font-display font-semibold text-ink tracking-tight leading-[1.08] mb-6" style={{ fontSize: 'clamp(2.4rem, 5vw, 4.25rem)' }}>
-            Websites, apps and marketing, built in Uyo.
-          </h1>
-          <p className="text-muted text-xl leading-relaxed mb-8 max-w-xl">
-            We help businesses plan and build websites, applications and automations, and get found online.
-          </p>
-          <div className="flex flex-wrap gap-3">
-            <Link to="/contact" className="btn-primary">Get a free consultation</Link>
-            <Link to="/portfolio" className="btn-outline">See our work</Link>
+      <section className="max-w-7xl mx-auto px-6 min-h-[88svh] flex flex-col justify-end pt-32 pb-12">
+        <h1 className="font-display font-semibold text-ink leading-[0.98] tracking-tight mb-10" style={{ fontSize: 'clamp(3.2rem, 12vw, 10rem)' }}>
+          Websites &amp; apps that work.
+        </h1>
+        <div className="grid md:grid-cols-2 gap-6 border-t border-ink pt-6">
+          <p className="text-xl md:text-2xl leading-snug max-w-lg">We are a digital agency in Uyo. We design, build and market digital products for businesses.</p>
+          <div className="flex flex-wrap gap-3 md:justify-end items-start">
+            <Link to="/contact" className="btn-primary">Start a project</Link>
+            <Link to="/portfolio" className="btn-outline">Work</Link>
           </div>
         </div>
-        <address className="not-italic border-l-4 border-primary pl-6 leading-loose">
-          <strong className="block">Talk to us</strong>
-          10 Brook Street, Uyo, Akwa Ibom State<br />
-          <a className="underline" href="tel:+2349038544515">0903 854 4515</a><br />
-          <a className="underline" href="mailto:contact@clikconsult.com.ng">contact@clikconsult.com.ng</a>
-        </address>
       </section>
 
       {/* Services */}
       <section className="bg-ink text-white">
-        <div className="max-w-6xl mx-auto px-6 py-16 md:py-24">
-          <h2 className="font-display font-semibold text-3xl md:text-4xl mb-10">What we do</h2>
-          <ul className="border-t border-white/20">
+        <div className="max-w-7xl mx-auto px-6 py-20 md:py-32">
+          <h2 className="text-lg text-white/70 mb-8">What we do</h2>
+          <ul>
             {services.map((s) => (
-              <li key={s.path} className="border-b border-white/20">
-                <Link to={s.path} className="grid md:grid-cols-[1fr_1.5fr] gap-2 md:gap-8 py-7 group">
-                  <h3 className="font-display font-medium text-2xl group-hover:underline underline-offset-4">{s.label}</h3>
-                  <p className="text-white/80">{s.desc}</p>
+              <li key={s.path} className="border-t border-white/20">
+                <Link to={s.path} className="flex items-center justify-between gap-4 py-6 md:py-8 group">
+                  <h3 className="font-display font-semibold text-3xl md:text-6xl tracking-tight group-hover:translate-x-2 transition-transform motion-reduce:transform-none">{s.label}</h3>
+                  <ArrowRight className="shrink-0" aria-hidden="true" />
                 </Link>
               </li>
             ))}
@@ -67,21 +59,16 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Process */}
-      <section className="max-w-6xl mx-auto px-6 py-16 md:py-24 grid lg:grid-cols-[1fr_1.5fr] gap-10">
-        <div>
-          <h2 className="section-heading mb-4">How a project runs</h2>
-          <p className="text-muted mb-6">Scope, milestones and delivery expectations are agreed before work begins.</p>
-          <Link to="/about" className="btn-outline">Meet the team</Link>
-        </div>
-        <ol className="space-y-6">
+      {/* Statement */}
+      <section className="max-w-7xl mx-auto px-6 py-24 md:py-36">
+        <p className="font-display font-semibold text-3xl md:text-6xl leading-tight tracking-tight max-w-5xl mb-16">
+          We agree the scope, the milestones and the delivery expectations before work begins.
+        </p>
+        <ol className="grid sm:grid-cols-2 lg:grid-cols-5 gap-8">
           {process.map((p, i) => (
-            <li key={p.title} className="grid grid-cols-[2.5rem_1fr] border-t border-ink/15 pt-5">
-              <span className="font-display font-semibold text-primary text-xl">{i + 1}</span>
-              <div>
-                <h3 className="font-display font-semibold text-lg">{p.title}</h3>
-                <p className="text-muted">{p.desc}</p>
-              </div>
+            <li key={p.title} className="border-t border-ink/20 pt-4">
+              <h3 className="font-display font-semibold text-xl mb-2">{i + 1}. {p.title}</h3>
+              <p className="text-muted">{p.desc}</p>
             </li>
           ))}
         </ol>
@@ -126,6 +113,14 @@ export default function Home() {
           <Link to="/blog" className="btn-outline">
             View all articles <ArrowRight size={15} />
           </Link>
+        </div>
+      </section>
+      {/* CTA */}
+      <section className="bg-primary text-white">
+        <div className="max-w-7xl mx-auto px-6 py-24 md:py-36">
+          <h2 className="font-display font-semibold leading-none tracking-tight mb-10" style={{ fontSize: 'clamp(3rem, 10vw, 8rem)' }}>Let’s build something.</h2>
+          <Link to="/contact" className="inline-block bg-white text-ink font-semibold px-7 py-4 rounded-md">Get in touch</Link>
+          <p className="mt-8"><a className="underline" href="tel:+2349038544515">0903 854 4515</a> · <a className="underline break-all" href="mailto:contact@clikconsult.com.ng">contact@clikconsult.com.ng</a></p>
         </div>
       </section>
     </main>
