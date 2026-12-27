@@ -10,7 +10,6 @@ import {
   MessageCircle,
   Minimize2,
   Send,
-  Sparkles,
   TrendingUp,
   Workflow,
   X,
@@ -182,17 +181,17 @@ export default function ChatBot() {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 18, scale: 0.96 }}
             transition={{ duration: 0.2, ease: 'easeOut' }}
-            className="mb-3 flex w-[calc(100vw-2rem)] max-w-[340px] max-h-[calc(100vh-6rem)] flex-col overflow-hidden rounded-2xl border border-white/10 bg-dark-2/95 shadow-2xl shadow-black/50 backdrop-blur-xl"
+            className="mb-3 flex w-[calc(100vw-2rem)] max-w-[340px] max-h-[calc(100vh-6rem)] flex-col overflow-hidden rounded-2xl border border-white/10 bg-dark-2/95 shadow-2xl shadow-black/50"
           >
-            <div className="shrink-0 border-b border-white/10 bg-mesh px-3.5 py-3">
+            <div className="shrink-0 border-b border-white/10 px-3.5 py-3">
               <div className="flex items-start justify-between gap-4">
                 <div className="flex items-center gap-3">
-                  <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-primary text-dark shadow-[0_0_28px_rgba(11,206,175,0.25)]">
+                  <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-primary text-dark">
                     <Bot size={18} />
                   </div>
                   <div>
                     <p className="font-display text-base font-bold text-white">ClikBot</p>
-                    <p className="flex items-center gap-1.5 text-xs text-white/40">
+                    <p className="flex items-center gap-1.5 text-xs text-white/70">
                       <span className="h-1.5 w-1.5 rounded-full bg-primary" />
                       Online assistant
                     </p>
@@ -203,7 +202,7 @@ export default function ChatBot() {
                     href={whatsappLink("Hi, I'd like to talk about a project.")}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex h-7 w-7 items-center justify-center rounded-full text-white/45 transition-colors hover:bg-white/10 hover:text-primary"
+                    className="flex h-7 w-7 items-center justify-center rounded-full text-white/70 transition-colors hover:bg-white/10 hover:text-primary"
                     aria-label="Continue on WhatsApp"
                     title="Continue on WhatsApp"
                   >
@@ -212,7 +211,7 @@ export default function ChatBot() {
                   <button
                     type="button"
                     onClick={() => setMinimized(true)}
-                    className="flex h-7 w-7 items-center justify-center rounded-full text-white/45 transition-colors hover:bg-white/10 hover:text-white"
+                    className="flex h-7 w-7 items-center justify-center rounded-full text-white/70 transition-colors hover:bg-white/10 hover:text-white"
                     aria-label="Minimize chat"
                   >
                     <Minimize2 size={14} />
@@ -220,7 +219,7 @@ export default function ChatBot() {
                   <button
                     type="button"
                     onClick={() => setOpen(false)}
-                    className="flex h-7 w-7 items-center justify-center rounded-full text-white/45 transition-colors hover:bg-white/10 hover:text-white"
+                    className="flex h-7 w-7 items-center justify-center rounded-full text-white/70 transition-colors hover:bg-white/10 hover:text-white"
                     aria-label="Close chat"
                   >
                     <X size={14} />
@@ -243,7 +242,7 @@ export default function ChatBot() {
                       </span>
                       <span>
                         <span className="block text-xs font-semibold text-white group-hover:text-primary">{title}</span>
-                        <span className="mt-0.5 block text-[11px] leading-relaxed text-white/35">{text}</span>
+                        <span className="mt-0.5 block text-[11px] leading-relaxed text-white/70">{text}</span>
                       </span>
                     </Link>
                   ))}
@@ -299,7 +298,7 @@ export default function ChatBot() {
                   value={input}
                   onChange={(event) => setInput(event.target.value)}
                   placeholder="Ask about services..."
-                  className="min-w-0 flex-1 bg-transparent px-3 text-xs text-white outline-none placeholder:text-white/25"
+                  className="min-w-0 flex-1 bg-transparent px-3 text-xs text-white outline-none placeholder:text-white/70"
                 />
                 <button
                   type="submit"
@@ -315,7 +314,7 @@ export default function ChatBot() {
                 href={whatsappLink("Hi, I'd like to talk about a project.")}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-2.5 flex items-center justify-center gap-1.5 text-[11px] text-white/35 hover:text-primary transition-colors"
+                className="mt-2.5 flex items-center justify-center gap-1.5 text-[11px] text-white/70 hover:text-primary transition-colors"
               >
                 <MessageCircle size={12} />
                 Prefer WhatsApp? Continue there instead
@@ -331,16 +330,16 @@ export default function ChatBot() {
           setOpen(true);
           setMinimized(false);
         }}
-        className="group flex items-center gap-2.5 rounded-full border border-primary/30 bg-dark-2/95 px-3 py-2.5 text-white shadow-2xl shadow-black/40 backdrop-blur-xl transition-all hover:border-primary hover:bg-dark"
+        className="group flex items-center gap-2.5 rounded-full border border-primary/30 bg-dark-2/95 px-3 py-2.5 text-white shadow-2xl shadow-black/40 transition-all hover:border-primary hover:bg-dark"
         aria-label="Open chat assistant"
       >
         <span className="relative flex h-10 w-10 items-center justify-center rounded-full bg-primary text-dark">
-          {open && minimized ? <MessageCircle size={18} /> : <Sparkles size={18} />}
+          {open && minimized ? <MessageCircle size={18} /> : <MessageCircle size={18} />}
           <span className="absolute -right-0.5 -top-0.5 h-3 w-3 rounded-full border-2 border-dark-2 bg-primary" />
         </span>
         <span className="hidden pr-1 text-left sm:block">
           <span className="block text-xs font-semibold">Chat with us</span>
-          <span className="flex items-center gap-1 text-xs text-white/35">
+          <span className="flex items-center gap-1 text-xs text-white/70">
             <BriefcaseBusiness size={12} />
             Find the right service
           </span>

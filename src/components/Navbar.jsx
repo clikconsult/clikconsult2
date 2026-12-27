@@ -102,11 +102,11 @@ export default function Navbar() {
                     <div className="grid grid-cols-2 gap-3">
                       {/* Technology Column */}
                       <div>
-                        <p className="text-[10px] text-muted uppercase tracking-widest mb-1.5 px-2">Technology</p>
+                        <p className="text-[10px] text-muted mb-1.5 px-2">Technology</p>
                         <div className="flex flex-col gap-0.5">
                           {devServices.map(s => (
                             <Link key={s.path} to={s.path} className="group flex items-center gap-2 px-2.5 py-1.5 rounded-lg text-xs text-white/70 hover:text-primary hover:bg-white/5 transition-all">
-                              <span className="flex h-6 w-6 items-center justify-center rounded-md bg-white/5 text-white/45 group-hover:bg-primary/10 group-hover:text-primary transition-colors">
+                              <span className="flex h-6 w-6 items-center justify-center rounded-md bg-white/5 text-white/70 group-hover:bg-primary/10 group-hover:text-primary transition-colors">
                                 <s.icon size={13} />
                               </span>
                               {s.label}
@@ -116,11 +116,11 @@ export default function Navbar() {
                       </div>
                       {/* Marketing Column */}
                       <div>
-                        <p className="text-[10px] text-muted uppercase tracking-widest mb-1.5 px-2">Marketing</p>
+                        <p className="text-[10px] text-muted mb-1.5 px-2">Marketing</p>
                         <div className="flex flex-col gap-0.5">
                           {mktServices.map(s => (
                             <Link key={s.path} to={s.path} className="group flex items-center gap-2 px-2.5 py-1.5 rounded-lg text-xs text-white/70 hover:text-primary hover:bg-white/5 transition-all">
-                              <span className="flex h-6 w-6 items-center justify-center rounded-md bg-white/5 text-white/45 group-hover:bg-primary/10 group-hover:text-primary transition-colors">
+                              <span className="flex h-6 w-6 items-center justify-center rounded-md bg-white/5 text-white/70 group-hover:bg-primary/10 group-hover:text-primary transition-colors">
                                 <s.icon size={13} />
                               </span>
                               {s.label}
@@ -185,14 +185,14 @@ export default function Navbar() {
                       className="overflow-hidden"
                     >
                       <div className="flex flex-col gap-1 py-3 border-b border-white/5">
-                        <p className="py-2 text-xs text-muted uppercase tracking-widest">Development</p>
+                        <p className="py-2 text-xs text-muted">Development</p>
                         {devServices.map(s => (
                           <Link key={s.path} to={s.path} className="flex items-center gap-2 py-2 pl-3 text-sm text-white/70 hover:text-primary">
                             <s.icon size={14} />
                             {s.label}
                           </Link>
                         ))}
-                        <p className="py-2 text-xs text-muted uppercase tracking-widest">Marketing</p>
+                        <p className="py-2 text-xs text-muted">Marketing</p>
                         {mktServices.map(s => (
                           <Link key={s.path} to={s.path} className="flex items-center gap-2 py-2 pl-3 text-sm text-white/70 hover:text-primary">
                             <s.icon size={14} />

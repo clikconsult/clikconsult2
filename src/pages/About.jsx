@@ -31,9 +31,9 @@ export default function About() {
           <p className="section-label mb-4">About Clikconsult</p>
           <h1 className="section-heading mb-6">
             A small team with<br />
-            <span className="text-gradient">an outsized impact</span>
+            <span className="text-primary">an outsized impact</span>
           </h1>
-          <p className="text-white/40 text-lg max-w-2xl mx-auto leading-relaxed">
+          <p className="text-white/70 text-lg max-w-2xl mx-auto leading-relaxed">
             We started Clikconsult because we kept seeing the same pattern: businesses with real potential, held back by mediocre digital presence. We fix that.
           </p>
         </Reveal>
@@ -51,7 +51,7 @@ export default function About() {
               loading="lazy"
               className="absolute inset-0 w-full h-full object-cover object-[78%_center]"
             />
-            <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-dark/90 to-transparent p-6">
+            <div className="absolute inset-x-0 bottom-0 p-6">
               <p className="font-display text-3xl font-bold text-white leading-none">2018</p>
               <p className="text-white/60 text-sm mt-1">Founded in Uyo, Nigeria</p>
             </div>
@@ -62,10 +62,10 @@ export default function About() {
           <h2 className="font-display text-3xl font-bold text-white mb-6 leading-tight">
             Built from a belief that good technology should be accessible to every business
           </h2>
-          <p className="text-white/40 leading-relaxed mb-4">
+          <p className="text-white/70 leading-relaxed mb-4">
             Clikconsult was founded in Uyo in 2018 with a single goal: give growing businesses the same quality of digital work that enterprise companies take for granted. Back then, that meant doing web projects for local SMEs who'd been burned by cheap freelancers or overpriced agencies.
           </p>
-          <p className="text-white/40 leading-relaxed mb-8">
+          <p className="text-white/70 leading-relaxed mb-8">
             Today, we work with clients across Nigeria, the UK, the US, and Canada — delivering web platforms, mobile apps, automations, and marketing campaigns that move real business metrics.
           </p>
           <Link to="/contact" className="btn-primary">Work with us <ArrowRight size={15} /></Link>
@@ -87,7 +87,7 @@ export default function About() {
                     <v.icon size={22} className="text-primary" />
                   </div>
                   <h3 className="font-display font-bold text-white text-lg mb-3">{v.title}</h3>
-                  <p className="text-white/40 text-sm leading-relaxed">{v.desc}</p>
+                  <p className="text-white/70 text-sm leading-relaxed">{v.desc}</p>
                 </div>
               </Reveal>
             ))}
@@ -105,14 +105,14 @@ export default function About() {
           {team.map((member, i) => (
             <Reveal key={member.name} delay={i * 0.1}>
               <div className="card-glass p-6">
-                <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-primary/20 to-blue-500/20 border border-white/10 flex items-center justify-center mb-4">
+                <div className="w-16 h-16 rounded-2xl border border-white/10 flex items-center justify-center mb-4">
                   <span className="font-display font-bold text-2xl text-primary">
                     {member.name.charAt(0)}
                   </span>
                 </div>
                 <h3 className="font-semibold text-white mb-0.5">{member.name}</h3>
                 <p className="text-primary text-xs mb-3">{member.role}</p>
-                <p className="text-white/40 text-xs leading-relaxed">{member.bio}</p>
+                <p className="text-white/70 text-xs leading-relaxed">{member.bio}</p>
               </div>
             </Reveal>
           ))}

@@ -12,7 +12,7 @@ export function Privacy() {
       <Reveal>
         <p className="section-label mb-4">Legal</p>
         <h1 className="section-heading mb-10">Privacy Policy</h1>
-        <div className="prose prose-invert max-w-none space-y-6 text-white/50 text-sm leading-relaxed">
+        <div className="prose prose-invert max-w-none space-y-6 text-white/70 text-sm leading-relaxed">
           <p>Last updated: January 1, 2025</p>
           <p>Clikconsult ("we", "us", "our") is committed to protecting your personal information. This policy explains what data we collect, how we use it, and your rights regarding that data.</p>
           <h2 className="font-display font-bold text-white text-xl mt-8 mb-3">What we collect</h2>
@@ -42,7 +42,7 @@ export function Terms() {
       <Reveal>
         <p className="section-label mb-4">Legal</p>
         <h1 className="section-heading mb-10">Terms of Use</h1>
-        <div className="space-y-6 text-white/50 text-sm leading-relaxed">
+        <div className="space-y-6 text-white/70 text-sm leading-relaxed">
           <p>Last updated: January 1, 2025</p>
           <p>By using the Clikconsult website and engaging our services, you agree to these terms. Please read them carefully.</p>
           <h2 className="font-display font-bold text-white text-xl mt-8 mb-3">Services</h2>

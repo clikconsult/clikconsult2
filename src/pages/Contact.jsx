@@ -60,9 +60,9 @@ export default function Contact() {
           <p className="section-label mb-4">Get in touch</p>
           <h1 className="section-heading mb-6">
             Let's talk about<br />
-            <span className="text-gradient">your project</span>
+            <span className="text-primary">your project</span>
           </h1>
-          <p className="text-white/40 text-lg max-w-xl mx-auto leading-relaxed">
+          <p className="text-white/70 text-lg max-w-xl mx-auto leading-relaxed">
             Tell us what you're working on. We'll come back within 24 hours with an honest assessment and next steps.
           </p>
         </Reveal>
@@ -77,7 +77,7 @@ export default function Contact() {
                 <Mail size={18} className="text-primary" />
               </div>
               <p className="text-white font-medium text-sm mb-1">Email us</p>
-              <a href="mailto:contact@clikconsult.com.ng" className="text-white/40 text-sm hover:text-primary transition-colors">
+              <a href="mailto:contact@clikconsult.com.ng" className="text-white/70 text-sm hover:text-primary transition-colors">
                 contact@clikconsult.com.ng
               </a>
             </div>
@@ -89,7 +89,7 @@ export default function Contact() {
                 <Phone size={18} className="text-primary" />
               </div>
               <p className="text-white font-medium text-sm mb-1">Call or WhatsApp</p>
-              <a href="tel:+2349038544515" className="text-white/40 text-sm hover:text-primary transition-colors">
+              <a href="tel:+2349038544515" className="text-white/70 text-sm hover:text-primary transition-colors">
                 +234 903 854 4515
               </a>
             </div>
@@ -101,7 +101,7 @@ export default function Contact() {
                 <MapPin size={18} className="text-primary" />
               </div>
               <p className="text-white font-medium text-sm mb-1">Location</p>
-              <p className="text-white/40 text-sm">Uyo, Nigeria<br />Remote-first — we work globally</p>
+              <p className="text-white/70 text-sm">Uyo, Nigeria<br />Remote-first — we work globally</p>
             </div>
           </Reveal>
 
@@ -111,14 +111,14 @@ export default function Contact() {
                 <Clock size={18} className="text-primary" />
               </div>
               <p className="text-white font-medium text-sm mb-1">Response time</p>
-              <p className="text-white/40 text-sm">We reply to all enquiries within 24 hours on business days.</p>
+              <p className="text-white/70 text-sm">We reply to all enquiries within 24 hours on business days.</p>
             </div>
           </Reveal>
 
           <Reveal delay={0.25}>
-            <div className="card-glass p-6 bg-gradient-to-br from-primary/10 to-blue-500/10 border-primary/20">
+            <div className="card-glass p-6 border-primary/20">
               <p className="text-white font-medium text-sm mb-2">Free consultation</p>
-              <p className="text-white/40 text-xs leading-relaxed">
+              <p className="text-white/70 text-xs leading-relaxed">
                 Not sure where to start? Book a free 30-minute discovery call and we'll help you figure out exactly what you need.
               </p>
             </div>
@@ -135,7 +135,7 @@ export default function Contact() {
                   type="button"
                   onClick={() => setActiveTab('form')}
                   className={`flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-medium transition-colors ${
-                    activeTab === 'form' ? 'bg-primary text-dark' : 'text-white/50 hover:text-white'
+                    activeTab === 'form' ? 'bg-primary text-dark' : 'text-white/70 hover:text-white'
                   }`}
                 >
                   <MessageSquare size={15} />
@@ -145,7 +145,7 @@ export default function Contact() {
                   type="button"
                   onClick={() => setActiveTab('calendar')}
                   className={`flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-medium transition-colors ${
-                    activeTab === 'calendar' ? 'bg-primary text-dark' : 'text-white/50 hover:text-white'
+                    activeTab === 'calendar' ? 'bg-primary text-dark' : 'text-white/70 hover:text-white'
                   }`}
                 >
                   <CalendarDays size={15} />
@@ -161,7 +161,7 @@ export default function Contact() {
                     <CheckCircle size={32} className="text-primary" />
                   </div>
                   <h3 className="font-display font-bold text-white text-2xl mb-3">Message received!</h3>
-                  <p className="text-white/40 max-w-sm mx-auto">
+                  <p className="text-white/70 max-w-sm mx-auto">
                     Thank you for reaching out. We'll review your details and come back to you within 24 hours.
                   </p>
                 </div>
@@ -169,7 +169,7 @@ export default function Contact() {
                 <form onSubmit={submit} className="space-y-5">
                   <div className="grid md:grid-cols-2 gap-5">
                     <div>
-                      <label className="block text-white/50 text-xs mb-2 tracking-wide">Full name *</label>
+                      <label className="block text-white/70 text-xs mb-2 tracking-wide">Full name *</label>
                       <input
                         name="name"
                         required
@@ -180,7 +180,7 @@ export default function Contact() {
                       />
                     </div>
                     <div>
-                      <label className="block text-white/50 text-xs mb-2 tracking-wide">Email address *</label>
+                      <label className="block text-white/70 text-xs mb-2 tracking-wide">Email address *</label>
                       <input
                         name="email"
                         type="email"
@@ -195,7 +195,7 @@ export default function Contact() {
 
                   <div className="grid md:grid-cols-2 gap-5">
                     <div>
-                      <label className="block text-white/50 text-xs mb-2 tracking-wide">Phone / WhatsApp</label>
+                      <label className="block text-white/70 text-xs mb-2 tracking-wide">Phone / WhatsApp</label>
                       <input
                         name="phone"
                         value={form.phone}
@@ -205,7 +205,7 @@ export default function Contact() {
                       />
                     </div>
                     <div>
-                      <label className="block text-white/50 text-xs mb-2 tracking-wide">Service of interest *</label>
+                      <label className="block text-white/70 text-xs mb-2 tracking-wide">Service of interest *</label>
                       <select
                         name="service"
                         required
@@ -222,7 +222,7 @@ export default function Contact() {
                   </div>
 
                   <div>
-                    <label className="block text-white/50 text-xs mb-2 tracking-wide">Approximate budget</label>
+                    <label className="block text-white/70 text-xs mb-2 tracking-wide">Approximate budget</label>
                     <select
                       name="budget"
                       value={form.budget}
@@ -237,7 +237,7 @@ export default function Contact() {
                   </div>
 
                   <div>
-                    <label className="block text-white/50 text-xs mb-2 tracking-wide">Tell us about your project *</label>
+                    <label className="block text-white/70 text-xs mb-2 tracking-wide">Tell us about your project *</label>
                     <textarea
                       name="message"
                       required

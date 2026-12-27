@@ -31,9 +31,9 @@ export default function Blog() {
           <p className="section-label mb-4">Insights</p>
           <h1 className="section-heading mb-6">
             Thinking out loud on<br />
-            <span className="text-gradient">tech and growth</span>
+            <span className="text-primary">tech and growth</span>
           </h1>
-          <p className="text-white/40 text-lg max-w-xl mx-auto leading-relaxed">
+          <p className="text-white/70 text-lg max-w-xl mx-auto leading-relaxed">
             Practical guides, honest takes, and real-world lessons from building digital products and running campaigns for over six years.
           </p>
         </Reveal>
@@ -42,7 +42,7 @@ export default function Blog() {
       {/* Featured post */}
       <section className="max-w-6xl mx-auto px-6 pb-10">
         <Reveal>
-          <div className={`card-glass p-10 bg-gradient-to-br ${featured.color} rounded-2xl`}>
+          <div className={`card-glass p-10 ${featured.color} rounded-2xl`}>
             <div className="grid lg:grid-cols-2 gap-8 items-center">
               <div>
                 <span className={`inline-block text-xs font-medium border rounded-full px-3 py-1 mb-4 ${categoryColors[featured.category] || 'text-primary border-primary/30 bg-primary/5'}`}>
@@ -51,8 +51,8 @@ export default function Blog() {
                 <h2 className="font-display font-bold text-white text-2xl md:text-3xl mb-4 leading-tight">
                   {featured.title}
                 </h2>
-                <p className="text-white/40 leading-relaxed mb-6">{featured.excerpt}</p>
-                <div className="flex items-center gap-4 text-white/30 text-sm mb-8">
+                <p className="text-white/70 leading-relaxed mb-6">{featured.excerpt}</p>
+                <div className="flex items-center gap-4 text-white/70 text-sm mb-8">
                   <span>{featured.date}</span>
                   <span>·</span>
                   <span className="flex items-center gap-1"><Clock size={13} /> {featured.readTime} read</span>
@@ -93,13 +93,13 @@ export default function Blog() {
               {group.items.map((post, i) => (
                 <Reveal key={post.slug} delay={i * 0.08}>
                   <Link to={`/blog/${post.slug}`} className="block group h-full">
-                    <div className={`card-glass p-7 h-full flex flex-col bg-gradient-to-br ${post.color} group-hover:border-primary/30 transition-all duration-300`}>
+                    <div className={`card-glass p-7 h-full flex flex-col  group-hover:border-primary/30 transition-all duration-300`}>
                       <div className="aspect-[16/9] rounded-lg bg-white/5 border border-white/5 overflow-hidden mb-5 -mt-1"><Illustration variant={categoryToIllustration(post.category)} className="w-full h-full" /></div>
                       <h3 className="font-display font-bold text-white text-lg mb-3 leading-tight flex-1 group-hover:text-primary/90 transition-colors">
                         {post.title}
                       </h3>
-                      <p className="text-white/40 text-sm leading-relaxed mb-5">{post.excerpt}</p>
-                      <div className="flex items-center justify-between text-white/25 text-xs mt-auto">
+                      <p className="text-white/70 text-sm leading-relaxed mb-5">{post.excerpt}</p>
+                      <div className="flex items-center justify-between text-white/70 text-xs mt-auto">
                         <span>{post.date}</span>
                         <span className="flex items-center gap-1"><Clock size={11} /> {post.readTime}</span>
                       </div>
@@ -118,7 +118,7 @@ export default function Blog() {
           <Reveal>
             <p className="section-label mb-4">Stay sharp</p>
             <h2 className="font-display text-3xl font-bold text-white mb-4">Get new articles in your inbox</h2>
-            <p className="text-white/40 mb-8 text-sm">No spam. Just one useful piece of content per week on building and growing digital businesses.</p>
+            <p className="text-white/70 mb-8 text-sm">No spam. Just one useful piece of content per week on building and growing digital businesses.</p>
             <div className="flex gap-3">
               <input
                 type="email"
