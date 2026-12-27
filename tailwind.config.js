@@ -15,6 +15,7 @@ export default {
         muted: '#4F625F',
       },
       fontFamily: {
+        serif: ['"Instrument Serif"', 'Georgia', 'serif'],
         display: ['Poppins', 'sans-serif'],
         body: ['Source Sans 3', 'sans-serif'],
       },
